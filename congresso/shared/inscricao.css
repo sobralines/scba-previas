@@ -115,3 +115,6 @@
 .insc-x:focus-visible{outline:2px solid #EC8807;outline-offset:2px}
 html:has(.insc-dlg[open]){overflow:hidden}
 @media(max-width:700px){.insc-dlg{width:100%;height:100%;max-height:none;border-radius:0}.insc-dlg .fluxo{min-height:calc(100% - 60px)}}
+
+/* regra do operador: botão com texto branco; laranja escuro para o branco ler */
+.btn.btn--sol, .btn.btn--sol:hover { background: #B35200; color: #fff; }

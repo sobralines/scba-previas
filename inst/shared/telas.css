@@ -334,3 +334,6 @@ a.t-card:hover .ir .ico{translate:4px 0}
 .interesse :is(input,textarea):focus{outline:none;box-shadow:inset 0 0 0 2px #EC8807}
 .interesse .nada-env{margin:0;font-size:.84rem;color:var(--tq2)}
 .interesse [role=status]:not(:empty){padding:.6rem .85rem;border-radius:10px;background:rgba(31,140,80,.08);color:#14633A;font-weight:600;font-size:.9rem}
+
+/* regra do operador: botão com texto branco; laranja escuro para o branco ler */
+.btn.btn--sol, .btn.btn--sol:hover { background: #B35200; color: #fff; }
