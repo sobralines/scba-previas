@@ -118,3 +118,4 @@ html:has(.insc-dlg[open]){overflow:hidden}
 
 /* regra do operador: botão com texto branco; laranja escuro para o branco ler */
 .btn.btn--sol, .btn.btn--sol:hover { background: #B35200; color: #fff; }
+button.btn-ouro, button.btn-ouro:hover { background: #B35200; color: #fff; }
