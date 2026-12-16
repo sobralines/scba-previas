@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Plataformas e encontros · Smart City Business America</title>
+<meta name="description" content="Encontros regionais, SCB-Con27, SCBA Nexus Media e SCBA Nexus Intelligence: como as frentes do Instituto Smart City Business America funcionam juntas ao longo do ano.">
+<meta name="theme-color" content="#12113A">
+<link rel="icon" href="/scba-previas/inst/img/logo-scba.webp">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/scba-previas/inst/shared/scba.css?v=1117m">
+<link rel="stylesheet" href="/scba-previas/inst/shared/telas.css?v=1612g">
+<style>
+/* ciclo: anel com 4 frentes + painel da frente escolhida */
+.t-ciclo{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1.6rem,4vw,3.5rem);align-items:center}
+@media(min-width:960px){.t-ciclo{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+.anel{position:relative;width:min(100%,470px);aspect-ratio:1;margin-inline:auto}
+.anel svg{position:absolute;inset:0;width:100%;height:100%}
+.anel .giro{position:absolute;inset:12%;border-radius:50%}
+.anel .giro::before{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#F8BB4E;box-shadow:0 0 16px 4px rgba(248,187,78,.7)}
+@media(prefers-reduced-motion:no-preference){.anel .giro{animation:t-gira 14s linear infinite}}
+@keyframes t-gira{to{rotate:360deg}}
+.anel .centro{position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;place-items:center;align-content:center;gap:.35rem;width:42%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2B2A6E,#12113A 70%);box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 60px -10px rgba(62,109,242,.7);text-align:center;color:#fff;font-size:.9rem;line-height:1.2}
+.anel .centro>small{font:600 .66rem var(--f-num);letter-spacing:.14em;text-transform:uppercase;color:#F8BB4E}
+.anel [role=tab]{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;display:grid;justify-items:center;gap:.45rem;width:8.6rem;padding:0;border:0;background:none;color:#fff;font:700 .86rem/1.2 var(--f-txt);text-align:center;cursor:pointer}
+.anel [role=tab] i{display:grid;place-items:center;width:3.6rem;height:3.6rem;border-radius:50%;background:#1C1A4C;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.28);transition:background .3s,box-shadow .3s,scale .3s var(--ease)}
+.anel [role=tab] .ico{width:1.4rem;height:1.4rem;color:#F8BB4E}
+.anel [role=tab][aria-selected=true] i{background:var(--og);box-shadow:0 0 0 6px rgba(248,187,78,.18),0 0 30px rgba(248,187,78,.5);scale:1.08}
+.anel [role=tab][aria-selected=true] .ico{color:#2A1700}
+.anel [role=tab]:hover i{box-shadow:inset 0 0 0 1.5px #F8BB4E}
+@media(max-width:699px){.anel{aspect-ratio:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.anel .nx{white-space:normal}.anel svg,.anel .giro,.anel .centro{display:none}.anel [role=tab]{position:static;translate:none;width:auto;grid-template-columns:auto 1fr;justify-items:start;align-items:center;padding:.5rem .6rem;border-radius:14px;background:rgba(255,255,255,.05);text-align:left}.anel [role=tab] i{width:2.4rem;height:2.4rem}.anel [role=tab][aria-selected=true]{background:rgba(248,187,78,.14)}}
+.frente{display:grid;gap:1.1rem}
+.frente .t-foto{--ar:16/9}
+.frente .kick{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;font:700 .72rem var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:#F8BB4E}
+.frente h3{margin:0;font-size:clamp(1.3rem,2vw,1.7rem);color:#fff}
+.frente>p{margin:0;color:var(--sn2);max-width:52ch}
+.frente .passa{display:flex;gap:.6rem;align-items:center;padding:.7rem .9rem;border-radius:12px;background:rgba(248,187,78,.1);box-shadow:inset 0 0 0 1px rgba(248,187,78,.35);font-weight:600;font-size:.9rem;color:#FFE3A3}
+.frente .passa .ico{width:1rem;height:1rem}
+.frente .t-lista{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+/* Nexus Media + Nexus Intelligence */
+.dupla{position:relative;display:grid;gap:.8rem}
+@media(min-width:900px){.dupla{grid-template-columns:1fr 1fr;gap:0}}
+.dupla .lado{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(320px,44vh,400px);padding:clamp(1.5rem,3.4vw,2.8rem);border-radius:24px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.dupla .lado>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.dupla .lado::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(18,17,58,.96) 0%,rgba(18,17,58,.82) 55%,rgba(18,17,58,.55) 100%)}
+.dupla .lado--d::after{background:linear-gradient(270deg,rgba(18,17,58,.96) 0%,rgba(18,17,58,.82) 55%,rgba(18,17,58,.55) 100%)}
+@media(min-width:900px){.dupla .lado--e{border-radius:24px 0 0 24px;padding-right:18%}.dupla .lado--d{border-radius:0 24px 24px 0;padding-left:18%;text-align:right;align-items:flex-end}.dupla .lado--d .t-lista li{flex-direction:row-reverse}}
+.dupla h3{margin:0;font-size:clamp(1.9rem,3.6vw,3rem);letter-spacing:-.03em;color:#fff}
+.dupla h3 small{display:block;font-size:.34em;letter-spacing:.14em;color:#BDBAD2;margin-bottom:.4rem}
+.dupla .verbo{margin:.6rem 0 1.1rem;padding-top:.7rem;border-top:2px solid #F8BB4E;width:fit-content;font-weight:700;color:#FFE3A3}
+.dupla .t-lista{gap:.45rem}.dupla .t-lista li{color:#fff;font-weight:600}
+.dupla .emb{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:2;display:grid;place-items:center;align-content:center;gap:.3rem;width:9.5rem;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2B2A6E,#12113A 70%);box-shadow:0 0 0 8px var(--papel-q),0 0 0 9px rgba(26,25,48,.12),0 20px 50px -20px rgba(18,17,58,.9);color:#fff;text-align:center;font-weight:800}
+.dupla .emb .ico{width:1.4rem;height:1.4rem;color:#F8BB4E}
+.dupla .emb small{font:600 .62rem var(--f-num);letter-spacing:.12em;text-transform:uppercase;color:#BDBAD2}
+@media(max-width:899px){.dupla .emb{position:static;translate:none;margin:-2.2rem auto;width:7.5rem}.dupla .lado--d{padding-top:2.8rem}.dupla .lado--e{padding-bottom:2.8rem}}
+.garantias{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1rem;margin-top:1.6rem}
+/* números + congresso */
+.t-num .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.t-num .nums>div:first-child{grid-column:1/-1}
+.t-num .nums>div:first-child b{font-size:clamp(2.6rem,5vw,3.8rem)}
+/* empresas */
+.entra{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin:0;padding:0;list-style:none}
+.entra li{display:grid;gap:.5rem;align-content:start;padding:1.3rem;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1px var(--lq),0 24px 46px -40px rgba(18,17,58,.6)}
+.entra .ico{width:2.6rem;height:2.6rem;padding:.65rem;border-radius:50%;background:var(--mar);color:#F8BB4E;-webkit-mask:none;mask:none;position:relative}
+.entra .ico::after{content:"";position:absolute;inset:.65rem;background:#F8BB4E;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.entra h3{margin:.3rem 0 0;font-size:1.05rem;color:var(--navy)}
+.entra p{margin:0;font-size:.9rem;color:var(--tq2)}
+.entra .selo{justify-self:start}
+</style>
+</head>
+<body data-site="instituto" data-page="/scba-previas/inst/plataformas" data-telas>
+<div class="prog"></div>
+<main data-linha>
+
+<section class="t-hero" style="--pos:center 35%">
+  <img src="/scba-previas/inst/img/flickr-08.webp" alt="Plenária lotada do SCB Congress, com palco e telão">
+  <div class="wrap">
+    <p class="t-k"><i class="ico i-tri"></i>Plataformas e encontros</p>
+    <h1>Uma só rede, <em>o ano inteiro</em></h1>
+    <p class="t-sub">Encontros pelo país, um congresso em São Paulo e duas plataformas de conteúdo, num mesmo calendário.</p>
+    <div class="t-acoes"><a class="btn-linha" href="#ciclo">Ver como funciona <i class="ico i-seta"></i></a></div>
+  </div>
+  <p class="t-cred">Foto: SCB Congress, edição anterior</p>
+</section>
+<div class="objetivo"><p class="wrap"><b>Objetivo desta página:</b> apresentar a empresas o ciclo do Instituto (encontros regionais, SCB-Con27, SCBA Nexus Media e SCBA Nexus Intelligence) como uma coisa só, sem proposta comercial.</p></div>
+
+<section class="t-sec t-mar" id="ciclo">
+  <div class="wrap">
+    <div class="t-cab t-cab--c"><h2 class="rv">Quatro frentes, <em>um só ciclo</em></h2><p class="lead rv">Toque em cada frente para ver o que ela faz e o que passa adiante.</p></div>
+    <div class="t-ciclo" data-tabs>
+      <div class="anel rv" role="tablist" aria-label="Frentes do Instituto">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="ga" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#F8BB4E"/><stop offset="1" stop-color="#3E6DF2"/></linearGradient></defs><circle cx="50" cy="50" r="38" fill="none" stroke="url(#ga)" stroke-width=".5" opacity=".7"/><circle cx="50" cy="50" r="44" fill="none" stroke="rgba(255,255,255,.12)" stroke-width=".3" stroke-dasharray="1 2"/><path d="M77 23l2.4-.4-.3 2.4M77 77l.4 2.4-2.4-.3M23 77l-2.4.4.3-2.4M23 23l-.4-2.4 2.4.3" fill="none" stroke="#F8BB4E" stroke-width=".7" stroke-linecap="round"/></svg>
+        <div class="giro" aria-hidden="true"></div>
+        <div class="centro"><small>Um ciclo</small><span><span class="marca"><b>Smart City</b> <small>Business America</small></span></span></div>
+        <button role="tab" id="tf1" aria-controls="f1" style="--x:50%;--y:12%"><i><span class="ico i-conversa"></span></i>Encontros regionais</button>
+        <button role="tab" id="tf2" aria-controls="f2" style="--x:88%;--y:50%"><i><span class="ico i-mic"></span></i>SCB-Con27</button>
+        <button role="tab" id="tf3" aria-controls="f3" style="--x:50%;--y:88%"><i><span class="ico i-play"></span></i><span class="nx"><small>SCBA</small><b>Nexus Media</b></span></button>
+        <button role="tab" id="tf4" aria-controls="f4" style="--x:12%;--y:50%"><i><span class="ico i-graf"></span></i><span class="nx"><small>SCBA</small><b>Nexus Intelligence</b></span></button>
+      </div>
+      <div>
+        <div class="frente" role="tabpanel" id="f1" aria-labelledby="tf1">
+          <figure class="t-foto"><img src="/scba-previas/inst/img/flickr-39.webp" alt="Convidados conversando em mesas redondas" loading="lazy"><figcaption>Foto de edição anterior do congresso</figcaption></figure>
+          <p class="kick">Antes do congresso <span class="selo selo--prev">Previsão</span></p>
+          <h3>Encontros regionais</h3>
+          <p>O Instituto vai até as regiões para ouvir cidades, reunir grupos reduzidos e mostrar soluções em operação.</p>
+          <ul class="t-lista"><li><i class="ico i-gov"></i>Com prefeitos</li><li><i class="ico i-conversa"></i>EcoSystems</li><li><i class="ico i-ideia"></i>Fórum de inovação</li></ul>
+          <p class="passa"><i class="ico i-seta"></i>Passa adiante: demandas e casos para o SCB-Con27</p>
+        </div>
+        <div class="frente" role="tabpanel" id="f2" aria-labelledby="tf2">
+          <figure class="t-foto"><img src="/scba-previas/inst/img/foto-01.webp" alt="Palco principal do congresso com plateia" loading="lazy"><figcaption>Foto de edição anterior do congresso</figcaption></figure>
+          <p class="kick">22 e 23 de junho de 2027 · Expo Center Norte</p>
+          <h3>SCB-Con27</h3>
+          <p>O Smart City Business Congress reúne governos, empresas e especialistas desde 2012. As pautas do ano chegam ao palco.</p>
+          <ul class="t-lista"><li><i class="ico i-mic"></i>Fóruns temáticos</li><li><i class="ico i-predio"></i>Área de exposição</li><li><i class="ico i-gente"></i>Gestores de todo o país</li></ul>
+          <p class="passa"><i class="ico i-seta"></i>Passa adiante: debates e falas para o Nexus</p>
+        </div>
+        <div class="frente" role="tabpanel" id="f3" aria-labelledby="tf3">
+          <figure class="t-foto"><img src="/scba-previas/inst/img/flickr-40.webp" alt="Entrevista gravada no estúdio montado no congresso" loading="lazy"><figcaption>Foto de edição anterior do congresso</figcaption></figure>
+          <p class="kick">O ano todo · faz o conhecimento circular</p>
+          <h3><span class="nx"><small>SCBA</small><b>Nexus Media</b></span></h3>
+          <p>Transforma encontros, entrevistas e debates em conteúdo que circula pelos canais do Instituto.</p>
+          <ul class="t-lista"><li><i class="ico i-cam"></i>Captura e produção</li><li><i class="ico i-play"></i>Edição</li><li><i class="ico i-rede"></i>Distribuição</li></ul>
+          <p class="passa"><i class="ico i-seta"></i>Passa adiante: conteúdo para o acervo</p>
+        </div>
+        <div class="frente" role="tabpanel" id="f4" aria-labelledby="tf4">
+          <figure class="t-foto"><img src="/scba-previas/inst/img/flickr-16.webp" alt="Visitantes acompanhando painel de operações integradas" loading="lazy"><figcaption>Foto de edição anterior do congresso</figcaption></figure>
+          <p class="kick">O ano todo · faz o conhecimento permanecer</p>
+          <h3><span class="nx"><small>SCBA</small><b>Nexus Intelligence</b></span></h3>
+          <p>Organiza o que foi dito em conhecimento estruturado, que pode ser pesquisado e reaproveitado.</p>
+          <ul class="t-lista"><li><i class="ico i-livro"></i>Organização e indexação</li><li><i class="ico i-lupa"></i>Síntese e análise</li><li><i class="ico i-graf"></i>Conhecimento estruturado</li></ul>
+          <p class="passa"><i class="ico i-seta"></i>Volta como pauta dos próximos encontros</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="t-sec t-claro" id="momentos">
+  <div class="wrap">
+    <div class="t-cab"><h2 class="rv">O que acontece <em>em cada momento</em></h2><p class="lead rv">Do credenciamento ao estúdio, é gente encontrando gente.</p></div>
+    <ul class="t-faixa rv">
+      <li><button type="button" aria-label="Chegar"></button><img src="/scba-previas/inst/img/flickr-06.webp" alt="" loading="lazy"><span class="n">1</span><div class="tx"><h3>Chegar</h3><p>Gestores, empresas e especialistas entram pelo credenciamento.</p></div></li>
+      <li><button type="button" aria-label="Ouvir"></button><img src="/scba-previas/inst/img/foto-06.webp" alt="" loading="lazy"><span class="n">2</span><div class="tx"><h3>Ouvir</h3><p>Mesas de conversa com tradução e tempo para perguntar.</p></div></li>
+      <li><button type="button" aria-label="Debater"></button><img src="/scba-previas/inst/img/foto-13.webp" alt="" loading="lazy"><span class="n">3</span><div class="tx"><h3>Debater</h3><p>Painéis temáticos nas arenas do congresso.</p></div></li>
+      <li><button type="button" aria-label="Encontrar"></button><img src="/scba-previas/inst/img/flickr-38.webp" alt="" loading="lazy"><span class="n">4</span><div class="tx"><h3>Encontrar</h3><p>Soluções na mão: demonstração e conversa direta.</p></div></li>
+      <li><button type="button" aria-label="Registrar"></button><img src="/scba-previas/inst/img/flickr-40.webp" alt="" loading="lazy"><span class="n">5</span><div class="tx"><h3>Registrar</h3><p>O estúdio grava entrevistas que viram conteúdo do Nexus.</p></div></li>
+    </ul>
+    <p class="legenda">Fotos de edições anteriores do SCB Congress.</p>
+  </div>
+</section>
+
+<section class="t-sec t-mar" id="ano">
+  <div class="wrap">
+    <div class="t-cab"><h2 class="rv">2027 <em>em um olhar</em></h2><p class="lead rv">Calendário previsto até o congresso. As datas de cada encontro ainda serão definidas.</p><div class="selos"><span class="selo selo--prev">Previsão</span></div></div>
+    <div class="t-ano rv">
+      <div class="l meses" aria-hidden="true"><span class="nome"></span><div class="t"><span>Fev</span><span>Mar</span><span>Abr</span><span>Mai</span><span>Jun</span><span>Jul →</span></div></div>
+      <div class="l"><p class="nome"><i class="ico i-gov"></i><span>Encontros com prefeitos<small>Nas associações de municípios</small></span></p><div class="t"><span class="b b--prev" style="--de:1;--ate:4">fevereiro a abril</span></div></div>
+      <div class="l"><p class="nome"><i class="ico i-conversa"></i><span>EcoSystems<small>4 encontros em empresas anfitriãs</small></span></p><div class="t"><span class="b b--prev" style="--de:1;--ate:5;--o:1">a partir de fevereiro</span></div></div>
+      <div class="l"><p class="nome"><i class="ico i-ideia"></i><span>Fóruns regionais de inovação<small>Com patrocinador e estrutura local</small></span></p><div class="t"><span class="b b--tbd" style="--de:1;--ate:6;--o:2">datas a definir</span></div></div>
+      <div class="l"><p class="nome"><i class="ico i-mic"></i><span>SCB-Con27<small>Expo Center Norte, São Paulo</small></span></p><div class="t"><span class="b b--con" style="--de:5;--ate:6;--o:3">22–23</span></div></div>
+      <div class="l"><p class="nome"><i class="ico i-play"></i><span>SCBA Nexus Media e SCBA Nexus Intelligence<small>Antes, durante e depois</small></span></p><div class="t"><span class="b" style="--de:1;--ate:7;--o:4">o ano todo</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="t-sec t-claro" id="nexus">
+  <div class="wrap">
+    <div class="t-cab t-cab--c"><h2 class="rv"><span class="nx"><small>SCBA</small><b>Nexus Media</b></span> <em>+</em> <span class="nx"><small>SCBA</small><b>Nexus Intelligence</b></span></h2><p class="lead rv">Duas frentes integradas: uma faz o conhecimento circular, a outra faz o conhecimento permanecer.</p></div>
+    <div class="dupla rv">
+      <div class="lado lado--e"><img src="/scba-previas/inst/img/flickr-40.webp" alt="" loading="lazy"><h3><small>SCBA</small>Nexus Media</h3><p class="verbo">Faz o conhecimento circular.</p><ul class="t-lista"><li><i class="ico i-cam"></i>Captura e produção</li><li><i class="ico i-play"></i>Edição</li><li><i class="ico i-rede"></i>Distribuição e amplificação</li></ul></div>
+      <div class="emb" aria-hidden="true"><i class="ico i-tri"></i>SCBA Nexus<small>duas frentes</small></div>
+      <div class="lado lado--d"><img src="/scba-previas/inst/img/flickr-16.webp" alt="" loading="lazy"><h3><small>SCBA</small>Nexus Intelligence</h3><p class="verbo">Faz o conhecimento permanecer.</p><ul class="t-lista"><li><i class="ico i-livro"></i>Organização e indexação</li><li><i class="ico i-lupa"></i>Síntese e análise</li><li><i class="ico i-graf"></i>Conhecimento estruturado</li></ul></div>
+    </div>
+    <div class="garantias">
+      <span class="sintese"><i class="ico i-check"></i>Curadoria e independência editorial do Instituto</span>
+      <span class="sintese"><i class="ico i-check"></i>Conteúdo comercial sempre identificado</span>
+      <a class="btn-linha" href="https://nexus.scbamerica.com/">Conheça o Nexus <i class="ico i-seta"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="t-sec t-mar t-num" id="numeros">
+  <div class="wrap t-dois">
+    <div>
+      <h2 class="rv">Desde 2012, <em>o mesmo encontro</em> cresce</h2>
+      <p class="lead rv">O congresso reúne governos, empresas e especialistas há mais de uma década. Em 2027, volta ao Expo Center Norte.</p>
+      <dl class="t-fatos rv" style="margin-top:1.6rem">
+        <div><dt><i class="ico i-cal"></i>SCB-Con27</dt><dd>22 e 23 de junho de 2027</dd></div>
+        <div><dt><i class="ico i-pin"></i>Onde</dt><dd>Expo Center Norte, São Paulo</dd></div>
+      </dl>
+      <div class="t-acoes"><a class="btn-linha" href="https://congress.scbamerica.com/o-evento">Conheça o congresso <i class="ico i-seta"></i></a></div>
+    </div>
+    <div>
+      <div data-nums="acumulado" class="rv"></div>
+      <p class="legenda">Acumulado das edições de 2012 a 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="t-sec t-claro" id="empresas">
+  <div class="wrap">
+    <div class="t-cab"><h2 class="rv">Onde uma empresa <em>entra</em></h2><p class="lead rv">Cada frente abre um jeito de participar. As regras ainda serão definidas.</p></div>
+    <ul class="entra rv">
+      <li><i class="ico i-predio"></i><h3>No congresso</h3><p>Área de exposição e fóruns temáticos do SCB-Con27.</p></li>
+      <li><i class="ico i-conversa"></i><h3>No EcoSystems</h3><p>Receber o grupo como empresa anfitriã e abrir um tema.</p><span class="selo selo--prev">Previsão</span></li>
+      <li><i class="ico i-ideia"></i><h3>Nos fóruns regionais</h3><p>Apoiar a estrutura local e mostrar soluções em operação.</p><span class="selo selo--prev">Previsão</span></li>
+      <li><i class="ico i-play"></i><h3>No Nexus</h3><p>Levar cases e conhecimento, com conteúdo comercial identificado.</p></li>
+    </ul>
+    <div class="off">
+      <button type="button" class="btn-off" aria-disabled="true" aria-describedby="regra-empresas"><i class="ico i-cadeado"></i>Quero participar</button>
+      <p id="regra-empresas">A regra de participação ainda será definida. Este botão ainda não envia nada.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<script src="/scba-previas/inst/shared/content.js?v=6dab59bc"></script>
+<script src="/scba-previas/inst/shared/site.js?v=1612f"></script>
+</body>
+</html>

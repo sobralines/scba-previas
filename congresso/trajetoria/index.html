@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="alternate" hreflang="pt-BR" href="https://congress.scbamerica.com/trajetoria/">
+<link rel="alternate" hreflang="en" href="https://congress.scbamerica.com/trajetoria/?lang=en">
+<link rel="alternate" hreflang="es" href="https://congress.scbamerica.com/trajetoria/?lang=es">
+<link rel="alternate" hreflang="x-default" href="https://congress.scbamerica.com/trajetoria/">
+<meta property="og:locale" content="pt_BR"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_LA">
+<title>Trajetória · SCB-Con27</title>
+<meta name="description" content="Primeiro evento de cidades inteligentes da América Latina, desde 2012. Treze edições, de Recife a São Paulo, e uma nova etapa em 22 e 23 de junho de 2027.">
+<link rel="canonical" href="https://congress.scbamerica.com/trajetoria/">
+<meta property="og:title" content="Trajetória · SCB-Con27">
+<meta property="og:description" content="Primeiro evento de cidades inteligentes da América Latina, desde 2012. Treze edições, de Recife a São Paulo, e uma nova etapa em 22 e 23 de junho de 2027.">
+<meta property="og:url" content="https://congress.scbamerica.com/trajetoria/">
+<meta property="og:image" content="https://congress.scbamerica.com/img/flickr-05.webp">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/scba-previas/congresso/img/logo-scba.webp">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/scba-previas/congresso/shared/scba.css?v=1216l">
+<style>
+.h-hero{min-height:min(88svh,840px)}
+.h-hero .wrap{padding-bottom:clamp(3.5rem,9vh,6rem)}
+.h-hero .crumb{font:400 .74rem var(--f-num);letter-spacing:.06em;color:var(--sobre-noite-2);margin:0 0 1.2rem}
+.h-hero .crumb a{color:#fff}
+.h-hero .btns{margin-top:0}
+.marco[role=button]{cursor:pointer;transition:translate .3s var(--ease)}
+.marco[role=button]:hover{translate:0 -3px}
+.marco[aria-pressed=true]{outline:2px solid var(--sol);outline-offset:2px}
+.ed-painel{margin-top:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem 2rem;padding:clamp(1.4rem,3vw,2.2rem);background:var(--org);color:#fff;border-radius:22px}
+.ed-painel b{display:block;font:800 clamp(1.5rem,3.4vw,2.3rem)/1.1 var(--f-disp);letter-spacing:-.04em;color:#fff}
+.ed-painel div:first-child b{background:var(--ouro);-webkit-background-clip:text;background-clip:text;color:transparent;padding-inline-end:.1em}
+.ed-painel div:nth-child(2) b{font-size:clamp(1rem,2vw,1.4rem)}
+.ed-painel span{display:block;margin-top:.4rem;font:400 .7rem/1.3 var(--f-num);letter-spacing:.08em;text-transform:uppercase;color:var(--sobre-noite-2)}
+.ed-painel .nota{grid-column:1/-1;margin:0;color:var(--sobre-noite-2)}
+.strip{scroll-padding-inline:max(1rem,calc((100vw - var(--wrap))/2))} /* o snap alinhava o 1º item à borda da tela */
+.galeria>figure{width:min(440px,80vw);--ar:3/2}
+.acum .cifras{--cols:5}
+@media(min-width:900px) and (max-width:1199px){.acum .cifras{--cols:3}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://congress.scbamerica.com/"},{"@type":"ListItem","position":2,"name":"Trajetória","item":"https://congress.scbamerica.com/trajetoria/"}]}
+</script>
+</head>
+<body data-site="congress" data-page="/scba-previas/congresso/trajetoria">
+<div class="prog"></div>
+<main data-linha>
+
+<section class="h-hero escuro">
+  <div class="foto-bg" data-parallax style="background-image:url(/scba-previas/congresso/img/flickr-05.webp)"></div><span class="credito">FOTO: INSTITUTO SMART CITY BUSINESS AMERICA</span>
+  <canvas class="rede" data-rede data-grupos="4" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="crumb"><a href="/scba-previas/congresso/">Home</a> › Trajetória</p>
+    <h1>Pioneiro <em>desde 2012</em></h1>
+    <p class="lead">Uma trajetória pioneira na agenda de cidades inteligentes da América Latina, iniciada em Recife e consolidada em São Paulo.</p>
+    <div class="btns"><a class="btn btn--sol" href="#cadastro" data-cadastro="expositor">Seja expositor</a><a class="btn btn--line" href="#cadastro" data-cadastro="parceiro">Seja parceiro</a><a class="btn btn--line" href="#cadastro" data-cadastro="patrocinador">Seja patrocinador</a></div>
+  </div>
+</section>
+
+<section class="sec sec--papel" id="edicoes">
+  <div class="wrap">
+    <div class="topo">
+      <!-- CONFIRMAR: 13 edições x 12 até 2026 -->
+      <h2 class="rv">Treze edições, <em>de Recife a São Paulo</em></h2>
+      <p class="lead rv">Explore as edições do SCB Congress e conheça sua evolução, os números de participantes e os principais marcos de cada ano.</p>
+    </div>
+  </div>
+  <div data-faixa="edicoes" aria-label="Edições do SCB Congress, de 2012 a 2027"></div>
+  <div class="wrap">
+    <div class="ed-painel" id="ed-painel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sec sec--dia">
+  <div class="wrap">
+    <div class="topo">
+      <h2 class="rv">Registros de <em>cada edição</em></h2>
+      <p class="lead rv">Registros históricos das edições do SCB Congress. Explore a evolução do evento ao longo dos anos.</p>
+    </div>
+  </div>
+  <div class="strip galeria rv" id="galeria" aria-label="Fotos de edições do SCB Congress"></div>
+</section>
+
+<section class="sec sec--papel acum">
+  <div class="wrap">
+    <div class="topo">
+      <h2 class="rv">O que construímos <em>desde 2012</em></h2>
+      <p class="lead rv">Governos, empresas, instituições, especialistas e lideranças reunidos ao longo de uma trajetória dedicada à transformação das cidades.</p>
+    </div>
+    <div class="cifras rv" id="cifras"></div>
+  </div>
+</section>
+
+<section class="sec sec--noite escuro">
+  <div class="aura"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="topo">
+      <h2 class="rv">Marcos de <em>uma trajetória</em></h2>
+      <p class="lead rv">Do primeiro evento em 2012 à criação do SCB Nexus, uma trajetória de expansão, articulação institucional e novas oportunidades de cooperação.</p>
+    </div>
+  </div>
+  <div data-faixa="instituto" aria-label="Marcos do Instituto SCBA"></div>
+</section>
+
+<section class="sec fecho escuro">
+  <div class="aura"><i></i><i></i><i></i></div>
+  <canvas class="rede" data-rede data-grupos="4" data-alvo="22–23 JUN 2027" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2>Faça parte do <em>próximo capítulo</em></h2>
+    <p>Em 2027, o SCB Congress inicia um novo capítulo, ampliando sua dimensão internacional e fortalecendo a integração entre lideranças, ecossistemas e soluções.</p>
+    <div class="btns"><a class="btn btn--sol" href="https://nexus.scbamerica.com/">Conheça o SCB Nexus</a><a class="btn btn--line" href="#edicoes">Percorra todas as edições</a></div>
+  </div>
+</section>
+
+</main>
+<script src="/scba-previas/congresso/shared/content.js?v=1612ig"></script>
+<script>
+(function () {
+  const S = window.SCBA, fmt = (n) => n.toLocaleString("pt-BR");
+  // galeria: uma foto por ano com acervo disponível (2012-2016, 2020 e 2021 pendentes); legenda = cena, local e ano
+  const g = [["10", "2017 · Autoridades com publicações, Centro Unimed, Curitiba-PR"], ["07", "2018 · Networking no estande, Expo Center Norte, São Paulo-SP"], ["14", "2019 · Troféus do Prêmio InovaCidade, Transamérica, São Paulo-SP"], ["16", "2022 · Estande de gestão de operações integradas, Pro Magno, São Paulo-SP"], ["18", "2023 · Solenidade InovaCidade"], ["36", "2024 · Premiados no palco da Arena, Pro Magno, São Paulo-SP"], ["19", "2025 · Premiados em grupo, Expo Center Norte, São Paulo-SP"], ["21", "2026 · Entrega de troféu no palco, Expo Center Norte, São Paulo-SP"]];
+  document.getElementById("galeria").innerHTML = g.map(([n, c]) => `<figure class="foto"><img src="/scba-previas/congresso/img/flickr-${n}.webp" alt="" loading="lazy" draggable="false" onerror="this.remove()"><figcaption>${c}</figcaption></figure>`).join("");
+  document.getElementById("cifras").innerHTML = S.acumulado.map((n) => `<div><b data-count="${n.v}" data-pre="${n.pre}">${n.pre + fmt(n.v)}</b><span>${n.l}</span></div>`).join("");
+})();
+</script>
+<script src="/scba-previas/congresso/shared/rede.js?v=1112t"></script>
+<script src="/scba-previas/congresso/shared/site.js?v=1116m"></script>
+<script>
+(function () {
+  const S = window.SCBA, f = (n) => n.toLocaleString("pt-BR"), faixa = document.querySelector('[data-faixa="edicoes"]'), painel = document.getElementById("ed-painel");
+  const marcos = Object.fromEntries(S.marcosInstituto), pj = S.projecao[0];
+  const itens = S.edicoes.map((e) => ({ a: e.a, c: e.local, p: e.p })).concat([{ a: 2027, c: "Expo Center Norte São Paulo-SP", proj: 1 }]);
+  const mostra = (i, el) => {
+    const e = itens[i], m = marcos[e.a];
+    faixa.querySelectorAll(".marco").forEach((x) => x.setAttribute("aria-pressed", x === el));
+    painel.innerHTML = `<div><b>${e.a}</b><span>Edição</span></div><div><b>${e.c}</b><span>Local</span></div>`
+      + `<div><b>${e.proj ? pj.pre + f(pj.v) : f(e.p)}</b><span>${e.proj ? pj.l + " (projeção)" : "participantes"}</span></div>`
+      + `<div><b>${m || "Sem registro"}</b><span>Marco do Instituto${m ? "" : " · sem registro neste ano"}</span></div>`
+      + (e.c === "Virtual" ? '<p class="nota">2020 foi realizada em formato virtual.</p>' : "");
+  };
+  const els = faixa.querySelectorAll(".marco");
+  els.forEach((el, i) => {
+    el.setAttribute("role", "button"); el.tabIndex = 0; el.setAttribute("aria-pressed", "false");
+    el.addEventListener("click", () => mostra(i, el));
+    el.addEventListener("keydown", (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); mostra(i, el); } });
+  });
+  mostra(els.length - 2, els[els.length - 2]); // abre na edição mais recente
+})();
+</script>
+</body>
+</html>

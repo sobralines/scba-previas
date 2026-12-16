@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>O que você precisa decidir · Smart City Business America</title>
+<meta name="description" content="As oito decisões que ainda dependem do presidente: valor da inscrição, quem entra de graça, gratuidade em segurança pública, desconto antecipado, parcelamento, reembolso e repasse, menores de 18 anos e chancela.">
+<meta name="theme-color" content="#12113A">
+<link rel="icon" href="/scba-previas/inst/img/logo-scba.webp">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="/scba-previas/inst/shared/scba.css?v=1117m">
+<link rel="stylesheet" href="/scba-previas/inst/shared/telas.css?v=1612g">
+<style>
+.ja{display:flex;gap:.7rem;align-items:center;max-width:760px;margin:0 0 clamp(2rem,5vw,3.2rem);padding:.85rem 1.1rem;border-radius:14px;background:rgba(31,140,80,.08);box-shadow:inset 0 0 0 1px rgba(31,140,80,.35);font-weight:600;font-size:.95rem;color:#14633A}
+.ja .ico{width:1.15rem;height:1.15rem}
+.grupo{display:grid;gap:clamp(1.2rem,3vw,3rem);scroll-margin-top:6rem}
+.grupo+.grupo{margin-top:clamp(2.6rem,6vw,4.5rem)}
+@media(min-width:960px){.grupo{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:start}.grupo>header{position:sticky;top:7rem}}
+.grupo>header h2{margin:0 0 .5rem}
+.grupo>header .t-foto{--ar:4/3;margin-top:1.1rem}
+@media(max-width:959px){.grupo>header .t-foto{display:none}}
+.decs{display:grid;gap:.8rem;margin:0;padding:0;list-style:none;max-width:720px}
+.dec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.2rem 1rem;padding:1.1rem 1.2rem 1.15rem;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1px var(--lq);scroll-margin-top:6rem;animation:t-in .45s both}
+.dec:target{box-shadow:inset 0 0 0 2px #EC8807,0 0 0 5px rgba(236,136,7,.15)}
+.dec .num{grid-row:span 4;display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--og);color:#2A1700;font:800 1rem var(--f-num)}
+.dec--1{box-shadow:inset 0 0 0 2px #EC8807,0 30px 60px -40px rgba(236,136,7,.8)}
+.dec h3{margin:.35rem 0 .4rem;font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.3;color:var(--mar)}
+.dec .ctx{margin:0 0 .5rem;font-size:.88rem;color:var(--tq2)}
+.dec .t-chips{margin:0 0 .6rem}.dec .t-chips li{font-weight:500;font-size:.82rem;padding:.3rem .65rem}
+.dec .sug{display:flex;gap:.55rem;align-items:flex-start;margin:0 0 .55rem;padding:.6rem .8rem;border-radius:10px;background:rgba(236,136,7,.08);font-weight:600;font-size:.92rem;line-height:1.4;color:var(--tq)}
+.dec .sug .ico{width:1.05rem;height:1.05rem;margin-top:.12rem;color:#C77700}
+.afeta{display:flex;flex-wrap:wrap;gap:.35rem;margin:0;padding:0;list-style:none}
+.afeta a{display:inline-flex;align-items:center;gap:.3rem;min-height:32px;padding:.2rem .65rem;border-radius:8px;background:var(--papel-q);box-shadow:inset 0 0 0 1px var(--lq);color:var(--navy);font:600 .78rem var(--f-txt);text-decoration:none}
+.afeta a:hover{box-shadow:inset 0 0 0 1.5px #F8BB4E}
+.afeta a::after{content:"→";color:#C77700}
+.resp{display:grid;gap:.6rem;margin:0;padding:0;list-style:none}
+.resp li{display:flex;align-items:center;gap:.8rem;padding:.8rem 1rem;border-radius:14px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--ln);font-size:.95rem;color:var(--sn)}
+.resp q{font:700 1.05rem var(--f-num);color:#F8BB4E;quotes:"“" "”"}
+@media(max-width:560px){.dec{grid-template-columns:minmax(0,1fr);padding:1rem}.dec .num{grid-row:auto;width:2.2rem;height:2.2rem;font-size:.9rem}}
+.opc{display:flex;flex-wrap:wrap;gap:.45rem;margin:.2rem 0 .7rem;padding:0;border:0}
+.opc label{position:relative;cursor:pointer}
+.opc input{position:absolute;opacity:0;pointer-events:none}
+.opc span{display:inline-flex;align-items:center;gap:.4rem;min-height:40px;padding:.45rem .85rem;border-radius:99px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--lq);font-size:.88rem;font-weight:600;color:var(--navy)}
+.opc label:hover span{box-shadow:inset 0 0 0 1.5px #C9A25A}
+.opc input:checked+span{background:var(--mar);color:#fff;box-shadow:none}
+.opc input:focus-visible+span{outline:3px solid #EC8807;outline-offset:2px}
+.opc .rec{font-style:normal;font:700 .62rem var(--f-num);letter-spacing:.08em;text-transform:uppercase;padding:.12rem .4rem;border-radius:6px;background:rgba(236,136,7,.14);color:#8a4f00}
+.opc input:checked+span .rec{background:rgba(248,187,78,.25);color:#FFD58A}
+.nota{display:grid;gap:.3rem;margin:0 0 .6rem;font:600 .8rem var(--f-txt);color:var(--tq2)}
+.nota textarea{min-height:3.2rem;padding:.55rem .75rem;border:0;border-radius:10px;background:var(--papel-q);box-shadow:inset 0 0 0 1.5px var(--lq);font:500 .95rem var(--f-txt);color:var(--tq);resize:vertical}
+.nota textarea:focus{outline:none;box-shadow:inset 0 0 0 2px #EC8807;background:#fff}
+.salvar{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:0 0 .7rem}
+.salvar .st,.copiar [role=status]{font-size:.82rem;color:var(--tq2)}
+.salvar .st[data-s=ok]{color:#14633A;font-weight:700}.salvar .st[data-s=falha]{color:#B23A0A;font-weight:700}
+.copiar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:-1.4rem 0 clamp(2rem,5vw,3rem)}
+.copiar textarea{flex-basis:100%;min-height:8rem;padding:.6rem;border-radius:10px;border:1px solid var(--lq);font:500 .85rem var(--f-txt)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style>
+</head>
+<body data-site="instituto" data-page="/scba-previas/inst/decisoes" data-telas>
+<div class="prog"></div>
+<main data-linha>
+
+<section class="t-hero t-hero--curto" style="--pos:center 55%">
+  <img src="/scba-previas/inst/img/flickr-37.webp" alt="Painel de debatedores no palco de uma arena do congresso">
+  <div class="wrap">
+    <p class="t-k"><i class="ico i-tri"></i>Para o presidente</p>
+    <h1>O que você precisa <em>decidir</em></h1>
+    <p class="t-sub">Oito respostas. A primeira destrava a captação.</p>
+    <div class="t-acoes"><a class="btn-ouro" href="#d-18">Começar pelo valor <i class="ico i-seta"></i></a></div>
+  </div>
+  <p class="t-cred">Foto: SCB Congress, edição anterior</p>
+</section>
+<div class="objetivo"><p class="wrap"><b>Objetivo desta página:</b> registrar, durante a reunião, o que o presidente decidir em cada item que ainda depende dele.</p></div>
+
+<section class="t-sec t-claro" id="decisoes">
+  <div class="wrap">
+    <p class="ja rv"><i class="ico i-check"></i>O resto já foi definido. Aqui fica só o que depende de você.</p>
+    <div class="copiar"><button type="button" class="btn-linha" data-copiar>Copiar tudo</button><span role="status" aria-live="polite" data-copiar-st></span><textarea readonly hidden data-copiar-txt aria-label="Texto das decisões para copiar"></textarea></div>
+
+    <div class="grupo" id="preco">
+      <header><h2 class="rv">Preço, entrada e <em>pagamento</em></h2><p class="lead rv">Sem valor, as páginas não recebem inscrição.</p>
+        <figure class="t-foto rv"><img src="/scba-previas/inst/img/flickr-01.webp" alt="Plateia do congresso com fones de tradução" loading="lazy"><figcaption>Foto de edição anterior do congresso</figcaption></figure></header>
+      <ol class="decs">
+        <li class="dec dec--1" id="d-18" data-dec="18" data-assunto="Valor da inscrição"><span class="num">18</span><div>
+          <h3>Qual o valor da inscrição?</h3>
+          <p class="ctx">Sem preço, a captação não começa: nenhuma página recebe contato antes disso. Vale para 1 dia, 2 dias, cada curso e os planos com sala VIP.</p>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 18</legend><label><input type="radio" name="o18" value="Informa o valor agora"><span>Informa o valor agora</span></label><label><input type="radio" name="o18" value="Informa até uma data"><span>Informa até uma data</span></label><label><input type="radio" name="o18" value="A equipe propõe e o presidente aprova"><span>A equipe propõe e o presidente aprova <em class="rec">recomendada</em></span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n18" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/inscricoes/#inscricao">Inscrições, valor</a></li></ul>
+        </div></li>
+        <li class="dec" id="d-1" data-dec="1" data-assunto="Quem entra de graça"><span class="num">1</span><div>
+          <h3>Quem entra de graça na inscrição do Smart City?</h3>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 1</legend><label><input type="radio" name="o1" value="Poder público, convidados e palestrantes"><span>Poder público, convidados e palestrantes <em class="rec">recomendada</em></span></label><label><input type="radio" name="o1" value="Só convidados e palestrantes"><span>Só convidados e palestrantes</span></label><label><input type="radio" name="o1" value="Outra"><span>Outra</span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n1" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/inscricoes/#inscricao">Inscrições, quem entra</a></li></ul>
+        </div></li>
+        <li class="dec" id="d-3" data-dec="3" data-assunto="Gratuidade indevida em segurança pública"><span class="num">3</span><div>
+          <h3>Como segurar inscrição gratuita indevida em segurança pública?</h3>
+          <p class="ctx">O fórum recebe divulgação como os demais. A gratuidade precisa de um filtro.</p>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 3</legend><label><input type="radio" name="o3" value="E-mail institucional validado na hora"><span>E-mail institucional validado na hora</span></label><label><input type="radio" name="o3" value="Convite individual de uso único"><span>Convite individual de uso único</span></label><label><input type="radio" name="o3" value="Aprovação manual antes de liberar"><span>Aprovação manual antes de liberar</span></label><label><input type="radio" name="o3" value="Identidade funcional mostrada na porta, sem guardar"><span>Identidade funcional mostrada na porta, sem guardar</span></label><label><input type="radio" name="o3" value="Sem gratuidade automática: paga e recebe de volta ao comprovar"><span>Sem gratuidade automática: paga e recebe de volta ao comprovar</span></label><label><input type="radio" name="o3" value="E-mail institucional ou convite; aprovação manual para os demais; conferência na porta"><span>E-mail institucional ou convite; aprovação manual para os demais; conferência na porta <em class="rec">recomendada</em></span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n3" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/como-trabalhar/#seguranca">Como a inscrição pode funcionar</a></li><li><a href="/scba-previas/inst/inscricoes/#inscricao">Inscrições, comprovação</a></li></ul>
+        </div></li>
+        <li class="dec" id="d-7" data-dec="7" data-assunto="Preço antecipado"><span class="num">7</span><div>
+          <h3>Preço menor para quem se inscreve cedo: confirma? Até quando?</h3>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 7</legend><label><input type="radio" name="o7" value="Sim, até uma data"><span>Sim, até uma data <em class="rec">recomendada</em></span></label><label><input type="radio" name="o7" value="Não"><span>Não</span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n7" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/inscricoes/#inscricao">Inscrições, valor</a></li></ul>
+        </div></li>
+        <li class="dec" id="d-8" data-dec="8" data-assunto="Parcelamento"><span class="num">8</span><div>
+          <h3>Parcelamento: em quantas vezes, com ou sem juros?</h3>
+          <p class="ctx">Pix, boleto, crédito e débito já estão definidos.</p>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 8</legend><label><input type="radio" name="o8" value="Sem parcelar"><span>Sem parcelar</span></label><label><input type="radio" name="o8" value="Com juros por conta do comprador"><span>Com juros por conta do comprador <em class="rec">recomendada</em></span></label><label><input type="radio" name="o8" value="Sem juros"><span>Sem juros</span></label><label><input type="radio" name="o8" value="Definir com a Tech Alliance"><span>Definir com a Tech Alliance</span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n8" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/inscricoes/#inscricao">Inscrições, pagamento</a></li></ul>
+        </div></li>
+      </ol>
+    </div>
+
+    <div class="grupo" id="regras">
+      <header><h2 class="rv">Regras da <em>inscrição</em></h2><p class="lead rv">Desistência e idade mínima.</p>
+        <figure class="t-foto rv"><img src="/scba-previas/inst/img/foto-11.webp" alt="Corredor do pavilhão cheio de visitantes" loading="lazy"><figcaption>Foto de edição anterior do congresso</figcaption></figure></header>
+      <ol class="decs">
+        <li class="dec" id="d-9" data-dec="9" data-assunto="Reembolso e repasse"><span class="num">9</span><div>
+          <h3>Reembolso fora dos 7 dias e repasse da inscrição: como fica?</h3>
+          <p class="ctx">Os 7 dias da lei valem. Repasse livre pode trazer gente fora do perfil para a rede do congresso.</p>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 9</legend><label><input type="radio" name="o9" value="Crédito e repasse dentro da mesma organização"><span>Crédito e repasse dentro da mesma organização <em class="rec">recomendada</em></span></label><label><input type="radio" name="o9" value="Sem devolução após 7 dias e sem repasse"><span>Sem devolução após 7 dias e sem repasse</span></label><label><input type="radio" name="o9" value="Devolução parcial até uma data e repasse livre"><span>Devolução parcial até uma data e repasse livre</span></label><label><input type="radio" name="o9" value="Outra"><span>Outra</span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n9" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/como-trabalhar/#desistencia">Como a inscrição pode funcionar</a></li><li><a href="/scba-previas/inst/inscricoes/#inscricao">Inscrições, desistência</a></li></ul>
+        </div></li>
+        <li class="dec" id="d-5" data-dec="5" data-assunto="Menor de 18 anos"><span class="num">5</span><div>
+          <h3>Menor de 18 anos pode se inscrever?</h3>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 5</legend><label><input type="radio" name="o5" value="Só com autorização e acompanhado de responsável"><span>Só com autorização e acompanhado de responsável <em class="rec">recomendada</em></span></label><label><input type="radio" name="o5" value="Não pode se inscrever"><span>Não pode se inscrever</span></label><label><input type="radio" name="o5" value="Outra"><span>Outra</span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n5" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/inscricoes/#inscricao">Inscrições, comprovação</a></li></ul>
+        </div></li>
+      </ol>
+    </div>
+
+    <div class="grupo" id="chancela">
+      <header><h2 class="rv">A <em>chancela</em></h2><p class="lead rv">Fica como proposta até haver critério e quem o valide.</p>
+        <figure class="t-foto rv"><img src="/scba-previas/inst/img/flickr-21.webp" alt="Premiados recebem troféu no palco" loading="lazy"><figcaption>Foto de edição anterior do congresso</figcaption></figure></header>
+      <ol class="decs">
+        <li class="dec" id="d-15" data-dec="15" data-assunto="Chancela"><span class="num">15</span><div>
+          <h3>Quem valida a chancela e com que critério?</h3>
+          <p class="ctx">Para ter credibilidade, precisa de alguém com autoridade validando critérios, análises e premiações do Instituto.</p>
+          <fieldset class="opc"><legend class="sr">Opções da decisão 15</legend><label><input type="radio" name="o15" value="Uma autoridade reconhecida valida os critérios"><span>Uma autoridade reconhecida valida os critérios <em class="rec">recomendada</em></span></label><label><input type="radio" name="o15" value="Só a diretoria"><span>Só a diretoria</span></label><label><input type="radio" name="o15" value="Adiar"><span>Adiar</span></label></fieldset>
+          <label class="nota">Anotação da reunião<textarea name="n15" rows="2" placeholder="O que o presidente decidiu, com detalhes (datas, condições)."></textarea></label>
+          <div class="salvar"><button type="button" class="btn-linha" data-salvar>Salvar</button><span class="st" role="status" aria-live="polite"></span></div>
+          <ul class="afeta"><li><a href="/scba-previas/inst/eventos-regionais/inovacao/#chancela">Fórum regional, chancela</a></li></ul>
+        </div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="t-sec t-mar t-sec--curta" id="responder">
+  <div class="wrap t-dois">
+    <div><h2 class="rv">Como <em>registrar</em></h2><p class="lead rv">Na reunião, item por item.</p></div>
+    <ul class="resp rv">
+      <li><q>1</q>marque a opção que o presidente escolher</li>
+      <li><q>2</q>anote o detalhe (data, condição)</li>
+      <li><q>3</q>salve: cada salvamento vira uma linha na planilha, e vale a última</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<script src="/scba-previas/inst/shared/content.js?v=6dab59bc"></script>
+<script src="/scba-previas/inst/shared/site.js?v=1612f"></script>
+<script>
+// Decisões da reunião: cada "Salvar" cria uma linha nova na planilha (a última vale). Rascunho fica no localStorage deste navegador.
+var PLANILHA_URL = 'https://script.google.com/macros/s/AKfycby4RfKPJsNen9ci5q7E199CDJJQDGo_D2Xv1C_1JNvWe38TLdn0EIzwQpwqpPvfYuH6/exec';
+(function () {
+  var decs = [].slice.call(document.querySelectorAll(".dec[data-dec]"));
+  var chave = function (id) { return "scba-decisao-" + id; };
+  var le = function (id) { try { return JSON.parse(localStorage.getItem(chave(id)) || "null"); } catch (e) { return null; } };
+  var grava = function (id, r) { try { localStorage.setItem(chave(id), JSON.stringify(r)); } catch (e) {} };
+  var escolha = function (d) { var o = d.querySelector("input:checked"); return o ? o.value : ""; };
+  decs.forEach(function (d) {
+    var id = d.dataset.dec, ta = d.querySelector("textarea"), st = d.querySelector(".st"), bt = d.querySelector("[data-salvar]");
+    var r = le(id);
+    if (r) {
+      [].forEach.call(d.querySelectorAll("input"), function (i) { i.checked = i.value === r.o; });
+      ta.value = r.n || "";
+      st.textContent = r.salvo ? "Salvo às " + r.salvo + "." : (r.o || r.n ? "Rascunho guardado neste navegador. Falta salvar." : "");
+    }
+    var rascunho = function () { grava(id, { o: escolha(d), n: ta.value }); st.dataset.s = ""; st.textContent = "Rascunho guardado neste navegador. Falta salvar."; };
+    d.addEventListener("change", rascunho); ta.addEventListener("input", rascunho);
+    bt.onclick = function () {
+      var o = escolha(d), n = ta.value.trim();
+      if (!o && !n) { st.dataset.s = "falha"; st.textContent = "Escolha uma opção ou escreva a anotação antes de salvar."; return; }
+      bt.disabled = true; st.dataset.s = ""; st.textContent = "Salvando…";
+      var corpo = { action: "create", id_lead: "dec" + id + "-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), data: new Date().toISOString(),
+        site: "decisoes", pagina: "/scba-previas/inst/decisoes", perfil: "Decisao " + id + ": " + d.dataset.assunto, interesse: o, mensagem: n, status: "decisao" };
+      fetch(PLANILHA_URL, { method: "POST", body: JSON.stringify(corpo) })
+        .then(function (res) { return res.json(); })
+        .then(function (res) {
+          if (!res || res.ok !== true) throw new Error("resposta");
+          var h = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
+          grava(id, { o: o, n: ta.value, salvo: h }); st.dataset.s = "ok"; st.textContent = "Salvo às " + h + " na planilha.";
+        })
+        .catch(function () { st.dataset.s = "falha"; st.textContent = "Não salvou (sem conexão ou erro da planilha). O texto continua aqui; tente de novo."; })
+        .then(function () { bt.disabled = false; });
+    };
+  });
+  var cb = document.querySelector("[data-copiar]"), cs = document.querySelector("[data-copiar-st]"), ct = document.querySelector("[data-copiar-txt]");
+  cb.onclick = function () {
+    var t = "Decisões do presidente (" + new Date().toLocaleDateString("pt-BR") + ")\n\n" + decs.map(function (d) {
+      return d.dataset.dec + ". " + d.querySelector("h3").textContent + "\n   Escolha: " + (escolha(d) || "—") + "\n   Anotação: " + (d.querySelector("textarea").value.trim() || "—");
+    }).join("\n\n");
+    var falhou = function () { ct.value = t; ct.hidden = false; ct.select(); cs.textContent = "Não deu para copiar sozinho: o texto está abaixo, selecionado."; };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { ct.hidden = true; cs.textContent = "Copiado."; }, falhou); else falhou();
+  };
+  console.assert(decs.length === 8, "decisões: devem ser 8");
+})();
+</script>
+</body>
+</html>
