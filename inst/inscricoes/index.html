@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Inscrição no SCB-Con27 (prévia) · Smart City Business America</title>
+<title>Inscrição no SCB-⁠Con27 (prévia) · Smart City Business America</title>
 <meta name="description" content="Inscrição no Smart City Business Congress 2027, 22 e 23 de junho, Expo Center Norte, São Paulo. Prévia: as inscrições abrem entre 15 e 31 de janeiro de 2027 e nada é enviado antes do preço.">
 <meta name="theme-color" content="#12113A">
 <link rel="icon" href="/scba-previas/inst/img/logo-scba.webp">
@@ -98,13 +98,13 @@ html{scroll-padding-top:var(--topo,100px)}
   <div class="wrap">
     <div class="selos"><span class="selo">Prévia</span><span class="selo selo--prev" data-so-exemplo hidden>Preço simulado, nada decidido</span></div>
     <p class="t-k"><i class="ico i-tri"></i>Smart City Business Congress 2027</p>
-    <h1>Inscrição no <em>SCB-Con27</em></h1>
+    <h1>Inscrição no <em>SCB-⁠Con27</em></h1>
     <p class="t-sub">22 e 23 de junho de 2027 · Expo Center Norte, São Paulo</p>
     <div class="t-acoes"><a class="btn-ouro" href="#inscricao">Fazer a inscrição <i class="ico i-seta"></i></a></div>
   </div>
   <p class="t-cred">Foto: credenciamento do SCB Congress, edição anterior</p>
 </section>
-<div class="objetivo"><p class="wrap"><b>Objetivo desta página:</b> testar o passo a passo da inscrição no SCB-Con27 antes de existir preço; nada é enviado.</p></div>
+<div class="objetivo"><p class="wrap"><b>Objetivo desta página:</b> testar o passo a passo da inscrição no SCB-⁠Con27 antes de existir preço; nada é enviado.</p></div>
 
 <section class="t-sec t-claro t-sec--curta" id="essencial">
   <div class="wrap t-dois">
@@ -247,8 +247,8 @@ html{scroll-padding-top:var(--topo,100px)}
 </section>
 
 </main>
-<script src="/scba-previas/inst/shared/content.js?v=6dab59bc"></script>
-<script src="/scba-previas/inst/shared/site.js?v=1612f"></script>
+<script src="/scba-previas/inst/shared/content.js?v=1712a"></script>
+<script src="/scba-previas/inst/shared/site.js?v=1712a"></script>
 <script>
 // Destino da simulação: mesmo Apps Script de shared/cadastro.js (planilha de captação). POST sem Content-Type, corpo JSON.
 var PLANILHA_URL = 'https://script.google.com/macros/s/AKfycby4RfKPJsNen9ci5q7E199CDJJQDGo_D2Xv1C_1JNvWe38TLdn0EIzwQpwqpPvfYuH6/exec';
@@ -323,7 +323,7 @@ var CAPTA = REGRAS.preco != null;
       estado("envio", "Enviando para a planilha…");
       // sem linha ainda (ou a criação falhou antes): cria com tudo o que já foi preenchido
       var p = linha ? post({ action: "update", rowIndex: linha, id_lead: ID, fields: limpos })
-        : post(Object.assign({ action: "create", id_lead: ID, site: "SIMULACAO inscricao SCB-Con27", status: "simulacao" }, tudo)).then(function (r) { if (!r.rowIndex) throw new Error("sem linha"); linha = r.rowIndex; });
+        : post(Object.assign({ action: "create", id_lead: ID, site: "SIMULACAO inscricao SCB-⁠Con27", status: "simulacao" }, tudo)).then(function (r) { if (!r.rowIndex) throw new Error("sem linha"); linha = r.rowIndex; });
       return p.then(function () { estado("ok", "Registrado na planilha (linha " + linha + "), como simulação."); },
         function () { estado("falha", "Sem conexão: nada foi gravado. Você pode seguir."); });
     });

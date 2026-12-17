@@ -38,12 +38,12 @@
   varre(document.body);
   new MutationObserver(function (ms) { ms.forEach(function (r) { if (r.type === "characterData") texto(r.target); else r.addedNodes.forEach(varre); }); }).observe(document.body, { childList: true, subtree: true, characterData: true });
 })();
-/* Fonte única de conteúdo. Números: PDFs oficiais (Apresentação SCB-Con27, SCB Nexus). Não digite números nas páginas: use SCBA.* */
+/* Fonte única de conteúdo. Números: PDFs oficiais (Apresentação SCB-⁠Con27, SCB Nexus). Não digite números nas páginas: use SCBA.* */
 window.SCBA = (function () {
   const B = "";
   const sites = {
     instituto: { nome: "Instituto SCBA", url: "/scba-previas/inst/" },
-    congress: { nome: "SCB-Con27", url: "https://congress.scbamerica.com/" },
+    congress: { nome: "SCB-⁠Con27", url: "https://congress.scbamerica.com/" },
     blog: { nome: "Blog SCBA", url: "https://blog.scbamerica.com/" },
   }; // Nexus é página do Instituto (data-site="instituto"), não site
 
@@ -126,7 +126,7 @@ window.SCBA = (function () {
 
   // Evento
   const evento = {
-    nome: "Smart City Business Congress 2027", sigla: "SCB-Con27", lema: "Fazer acontecer",
+    nome: "Smart City Business Congress 2027", sigla: "SCB-⁠Con27", lema: "Fazer acontecer",
     datas: "22 e 23 de junho de 2027", inicio: "2027-06-22T09:00:00-03:00",
     local: "Expo Center Norte", cidade: "São Paulo", url: "congress.scbamerica.com",
   };
@@ -218,13 +218,13 @@ window.SCBA = (function () {
   ];
   const nexus = {
     ciclo: [["Capturar e produzir", "Temas e pessoas selecionados, captados com qualidade editorial e audiovisual."], ["Transformar", "Edição, contexto e síntese que desdobram cada conteúdo em novos formatos."], ["Organizar", "Transcrição e indexação por tema, pessoa, organização e território."], ["Distribuir", "Conteúdo levado aos canais, públicos e formatos certos."], ["Gerar inteligência", "Análises, sínteses e estudos a partir do que foi dito e debatido."]],
-    instrumentos: [["Congresso", "O grande encontro anual, o SCB-Con27."], ["Fóruns temáticos", "Agendas especializadas por ecossistema."], ["Publicações", "Conhecimento organizado e circulando o ano todo."], ["Grupos de trabalho", "Cooperação entre ecossistemas em torno de objetivos comuns."], ["Reuniões estratégicas", "Diálogo qualificado entre instituições e lideranças."], ["Comitês e conselhos", "Governança e curadoria independentes."], ["Prêmios e reconhecimentos", "Valorização de iniciativas de impacto."], ["Missões e intercâmbios", "Experiências internacionais e cooperação entre cidades."], ["Programas permanentes", "Relacionamento contínuo, antes, durante e depois de cada edição."]],
+    instrumentos: [["Congresso", "O grande encontro anual, o SCB-⁠Con27."], ["Fóruns temáticos", "Agendas especializadas por ecossistema."], ["Publicações", "Conhecimento organizado e circulando o ano todo."], ["Grupos de trabalho", "Cooperação entre ecossistemas em torno de objetivos comuns."], ["Reuniões estratégicas", "Diálogo qualificado entre instituições e lideranças."], ["Comitês e conselhos", "Governança e curadoria independentes."], ["Prêmios e reconhecimentos", "Valorização de iniciativas de impacto."], ["Missões e intercâmbios", "Experiências internacionais e cooperação entre cidades."], ["Programas permanentes", "Relacionamento contínuo, antes, durante e depois de cada edição."]],
     ecossistemas: [["Governos", "Prefeituras, estados e instituições públicas."], ["Empresas", "Operadores, concessionárias e provedores de solução."], ["Universidades", "Pesquisa e conhecimento aplicado."], ["Sociedade", "Organizações da sociedade civil e cidadãos."], ["Investidores", "Capital e estruturação de projetos."], ["Organismos internacionais", "Multilaterais e redes de cidades."], ["Especialistas", "Conhecimento técnico e curadoria."], ["Entidades representativas", "Associações, federações e conselhos."]],
     camadas: [["Capacidade de cooperar", "Relações de confiança que transformam interesses em ação conjunta."], ["Conhecimento", "Conhecimento compartilhado que amplia compreensão e inspira soluções."], ["Tecnologia", "Tecnologia que conecta, integra e aumenta a eficiência das soluções."], ["Investimentos", "Investimentos que viabilizam projetos, infraestrutura e desenvolvimento sustentável."], ["Infraestrutura", "Infraestrutura que cria condições essenciais para o desenvolvimento e a qualidade de vida."]],
   };
   const rodape = {
     Instituto: [["Quem somos", "/scba-previas/inst/quem-somos"], ["Diretoria Executiva", "/scba-previas/inst/diretoria"], ["Nexus", "https://nexus.scbamerica.com/"], ["Blog SCBA", "https://blog.scbamerica.com/"]],
-    "SCB-Con27": [["O Evento", "https://congress.scbamerica.com/o-evento"], ["Atividades", "https://congress.scbamerica.com/atividades"], ["Expo e Experiências", "https://congress.scbamerica.com/expo"], ["Informações", "https://congress.scbamerica.com/informacoes"]],
+    "SCB-⁠Con27": [["O Evento", "https://congress.scbamerica.com/o-evento"], ["Atividades", "https://congress.scbamerica.com/atividades"], ["Expo e Experiências", "https://congress.scbamerica.com/expo"], ["Informações", "https://congress.scbamerica.com/informacoes"]],
     Contato: [["Fale conosco", "#cadastro", "contato"], ["Imprensa", "https://congress.scbamerica.com/informacoes#imprensa"], ["Manual da marca", "#cadastro", "contato"]],
   };
   const foto = (n) => B + "/scba-previas/inst/img/foto-" + String(n).padStart(2, "0") + ".webp";

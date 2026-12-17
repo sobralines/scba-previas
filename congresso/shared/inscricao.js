@@ -1,4 +1,4 @@
-/* Inscrição do SCB-Con27: fonte única do passo a passo (marcação, regras, envio à planilha).
+/* Inscrição do SCB-⁠Con27: fonte única do passo a passo (marcação, regras, envio à planilha).
    Uso: um elemento [data-inscricao] na página. Na LP central fica dentro da página; nas páginas de setor,
    dentro de <dialog class="insc-dlg">, aberto por qualquer [data-abre-inscricao] (o atributo data-setor do
    [data-inscricao] diz o setor). A LP central também aceita ?setor=<slug> (lista fechada em SETORES).
@@ -172,7 +172,7 @@ var SETORES = {
       estado("envio", "Enviando para a planilha…");
       // sem linha ainda (ou a criação falhou antes): cria com tudo o que já foi preenchido
       var p = linha ? post({ action: "update", rowIndex: linha, id_lead: ID, fields: limpos })
-        : post(Object.assign({ action: "create", id_lead: ID, site: "SIMULACAO inscricao SCB-Con27", status: "simulacao" }, tudo)).then(function (r) { if (!r.rowIndex) throw new Error("sem linha"); linha = r.rowIndex; });
+        : post(Object.assign({ action: "create", id_lead: ID, site: "SIMULACAO inscricao SCB-⁠Con27", status: "simulacao" }, tudo)).then(function (r) { if (!r.rowIndex) throw new Error("sem linha"); linha = r.rowIndex; });
       return p.then(function () { estado("ok", "Registrado na planilha (linha " + linha + "), como simulação."); },
         function () { estado("falha", "Sem conexão: nada foi gravado. Você pode seguir."); });
     });

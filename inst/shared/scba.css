@@ -587,7 +587,7 @@ em.sol,.ouro,h1 em,h2 em,h3 em,.h1 em{font-style:normal}
 .quadro--claro h3{color:var(--tinta)}.quadro--claro p{color:var(--tinta-2)}.quadro--claro .quadro-tit{color:var(--navy)}
 .quadro--claro li::before{background:var(--sol);box-shadow:0 0 0 4px rgba(236,136,7,.16)}
 
-/* ciclo do SCB-Nexus: 12 meses convergindo no SCB-Con27: <div data-ciclo></div> (desenhado pelo site.js) */
+/* ciclo do SCB-Nexus: 12 meses convergindo no SCB-⁠Con27: <div data-ciclo></div> (desenhado pelo site.js) */
 .ciclo{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;background:var(--org);color:var(--sobre-noite);box-shadow:0 40px 80px -48px rgba(7,11,38,.7)}
 .ciclo svg{display:block;width:100%;height:auto;overflow:visible}
 .ciclo .grade-m{stroke:rgba(233,236,250,.07)}

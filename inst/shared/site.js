@@ -88,7 +88,7 @@
   const item = (m) => m.sub
     ? `<li><button aria-haspopup="true" aria-expanded="false">${m.t} <span aria-hidden="true">▾</span></button><ul class="sub">${m.sub.map(([t, u]) => `<li><a href="${u}"${atual(u)}>${t}</a></li>`).join("")}</ul></li>`
     : `<li><a href="${m.u}"${atual(m.u)}>${m.t}</a></li>`;
-  const marca = { congress: "<b>SCB-Con<i>27</i></b>", blog: "<b>Blog</b>", instituto: "" }[site];
+  const marca = { congress: "<b>SCB-⁠Con<i>27</i></b>", blog: "<b>Blog</b>", instituto: "" }[site];
   const logo = `<a class="logo" href="${S.sites[site].url}" aria-label="${S.sites[site].nome}, início"><img src="${S.B}/scba-previas/inst/img/logo-scba.webp" alt="${marca ? "" : "Smart City Business America"}" width="96" height="40">${marca}</a>`;
   const ctas = S.cta[site].map(([t, u, k, p]) => `<a class="btn btn--${k} btn--sm" href="${u}"${p ? ` data-cadastro="${p}"` : ""}>${t}</a>`).join("");
   const band = {
@@ -101,7 +101,7 @@
   const rbar = `<div class="rbar"><div class="wrap"><nav aria-label="Sites da rede SCBA">${Object.entries(S.sites).map(([k, v]) => `<a href="${v.url}"${k === site ? ' aria-current="true"' : ""}>${v.nome}</a>`).join("")}</nav>${idiomas}</div></div>`;
   const hdr = `<header class="hdr"><div class="wrap">${logo}<ul class="menu" role="list">${S.menus[site].map(item).join("")}</ul><div class="hdr-cta">${ctas}</div><button class="burger" aria-label="Abrir menu" aria-controls="gaveta" aria-expanded="false"><span></span></button></div></header>`;
   const gav = `<div class="drawer" id="gaveta" role="dialog" aria-modal="true" aria-label="Menu"><button class="fechar" aria-label="Fechar menu">✕</button><ul>${S.menus[site].map((m) => m.sub ? `<li><details><summary>${m.t}</summary><ul>${m.sub.map(([t, u]) => `<li><a href="${u}">${t}</a></li>`).join("")}</ul></details></li>` : `<li><a href="${m.u}">${m.t}</a></li>`).join("")}</ul><p class="mut" style="color:var(--sobre-noite-2)">Navegue também por:</p><ul>${Object.values(S.sites).map((v) => `<li><a href="${v.url}" style="font-size:1.1rem">${v.nome}</a></li>`).join("")}</ul>${idiomas}</div>`;
-  const ftr = `<footer class="ftr"><div class="wrap"><div><img class="logo-rod-branca" src="/scba-previas/inst/img/logo-scba-branca.webp?v=1117" alt="SCBA" height="42"><p>Instituto Smart City Business America. Realizador do SCB Congress, do SCBA Nexus Media e do SCBA Nexus Intelligence.</p></div>${Object.entries(S.rodape).map(([h, l]) => `<div><h4>${h}</h4><ul>${l.map(([t, u, p]) => `<li><a href="${u}"${p ? ` data-cadastro="${p}"` : ""}>${t}</a></li>`).join("")}</ul></div>`).join("")}<div class="redes-bloco">${[["Instituto", "Instituto SCBA"], ["Congresso", "Congresso SCB-Con27"]].map(([g, t]) => `<div class="redes-g"><h4>${t}</h4><ul role="list">${S.redes.filter((r) => r.g === g).map((r) => `<li><a href="${r.u}" target="_blank" rel="noopener" style="--c:${r.c}" aria-label="${r.p} do ${t}: ${r.h}"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${r.d}"/></svg></i><span><b>${r.p}</b><small translate="no">${r.h}</small></span></a></li>`).join("")}</ul></div>`).join("")}</div><div class="fim"><span>© 2026 Instituto SCBA. Todos os direitos reservados.</span></div></div></footer>`;
+  const ftr = `<footer class="ftr"><div class="wrap"><div><img class="logo-rod-branca" src="/scba-previas/inst/img/logo-scba-branca.webp?v=1117" alt="SCBA" height="42"><p>Instituto Smart City Business America. Realizador do SCB Congress, do SCBA Nexus Media e do SCBA Nexus Intelligence.</p></div>${Object.entries(S.rodape).map(([h, l]) => `<div><h4>${h}</h4><ul>${l.map(([t, u, p]) => `<li><a href="${u}"${p ? ` data-cadastro="${p}"` : ""}>${t}</a></li>`).join("")}</ul></div>`).join("")}<div class="redes-bloco">${[["Instituto", "Instituto SCBA"], ["Congresso", "Congresso SCB-⁠Con27"]].map(([g, t]) => `<div class="redes-g"><h4>${t}</h4><ul role="list">${S.redes.filter((r) => r.g === g).map((r) => `<li><a href="${r.u}" target="_blank" rel="noopener" style="--c:${r.c}" aria-label="${r.p} do ${t}: ${r.h}"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${r.d}"/></svg></i><span><b>${r.p}</b><small translate="no">${r.h}</small></span></a></li>`).join("")}</ul></div>`).join("")}</div><div class="fim"><span>© 2026 Instituto SCBA. Todos os direitos reservados.</span></div></div></footer>`;
   const fixo = document.body.hasAttribute("data-cta-fixo") || site === "congress"
     ? `<div class="cta-fixo">${S.cta[site].map(([t, u, k, p]) => `<a class="btn btn--${k} btn--sm" href="${u}"${p ? ` data-cadastro="${p}"` : ""}>${t}</a>`).join("")}</div>` : "";
   document.body.insertAdjacentHTML("afterbegin", `<a class="skip" href="#conteudo">Ir para o conteúdo</a><div class="site-topo" id="topo">${rbar}${hdr}</div>${gav}`);
@@ -179,7 +179,7 @@
     const lin = (n, w) => { const max = Math.floor(w / 7.2), r = []; let c = ""; n.split(" ").forEach((p) => { if ((c + " " + p).trim().length > max && c) { r.push(c); c = p; } else c = (c + " " + p).trim(); }); r.push(c); return r; };
     const L = [[10, 10, 180, 90], [200, 10, 150, 90], [360, 10, 130, 90], [10, 110, 130, 80], [150, 110, 120, 80], [280, 110, 100, 80], [390, 110, 100, 80], [10, 200, 480, 70]];
     el.classList.add("mapa");
-    el.innerHTML = `<svg viewBox="0 0 500 280" role="group" aria-label="Planta esquemática dos espaços do SCB-Con27">${S.espacos.map((e, i) => { const [x, y, w, h] = L[i]; return `<g class="esp" tabindex="0" role="button" aria-pressed="false" data-i="${i}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8"/><text text-anchor="middle">${lin(e.n, w).map((t, k, a) => `<tspan x="${x + w / 2}" y="${y + h / 2 + 4 + (k - (a.length - 1) / 2) * 15}">${t}</tspan>`).join("")}</text></g>`; }).join("")}</svg><div class="mapa-info" aria-live="polite"><h3></h3><p></p><p class="tag"></p></div><p class="selo" style="grid-column:1/-1">Planta esquemática e ilustrativa, sujeita a ajustes de layout</p>`;
+    el.innerHTML = `<svg viewBox="0 0 500 280" role="group" aria-label="Planta esquemática dos espaços do SCB-⁠Con27">${S.espacos.map((e, i) => { const [x, y, w, h] = L[i]; return `<g class="esp" tabindex="0" role="button" aria-pressed="false" data-i="${i}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8"/><text text-anchor="middle">${lin(e.n, w).map((t, k, a) => `<tspan x="${x + w / 2}" y="${y + h / 2 + 4 + (k - (a.length - 1) / 2) * 15}">${t}</tspan>`).join("")}</text></g>`; }).join("")}</svg><div class="mapa-info" aria-live="polite"><h3></h3><p></p><p class="tag"></p></div><p class="selo" style="grid-column:1/-1">Planta esquemática e ilustrativa, sujeita a ajustes de layout</p>`;
     const sel = (i) => { $$(".esp", el).forEach((g, k) => g.setAttribute("aria-pressed", k === i)); const e = S.espacos[i]; $("h3", el).textContent = e.n; $(".mapa-info p", el).textContent = e.d; $(".mapa-info .tag", el).textContent = e.f; };
     $$(".esp", el).forEach((g) => { g.onclick = () => sel(+g.dataset.i); g.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sel(+g.dataset.i); } }; }); sel(0);
   });
@@ -208,12 +208,12 @@
     }
   });
 
-  // <div data-ciclo>: o ano do SCB Nexus (jul/2026 a jun/2027) convergindo no SCB-Con27 e seguindo depois (tracejado). Esquema ilustrativo, sem datas de atividades.
+  // <div data-ciclo>: o ano do SCB Nexus (jul/2026 a jun/2027) convergindo no SCB-⁠Con27 e seguindo depois (tracejado). Esquema ilustrativo, sem datas de atividades.
   $$("[data-ciclo]").forEach((el, n) => {
     const M = ["jul", "ago", "set", "out", "nov", "dez", "jan", "fev", "mar", "abr", "mai", "jun"];
     const F = [1, 2, 3, 4, 7].map((i) => S.nexus.instrumentos[i][0]);
     el.classList.add("ciclo"); el.setAttribute("role", "img");
-    el.setAttribute("aria-label", `Esquema: ao longo de 12 meses, de julho de 2026 a junho de 2027, ${F.join(", ").toLowerCase()} do SCBA convergem no SCB-Con27, em ${S.evento.datas}, e seguem depois do evento.`);
+    el.setAttribute("aria-label", `Esquema: ao longo de 12 meses, de julho de 2026 a junho de 2027, ${F.join(", ").toLowerCase()} do SCBA convergem no SCB-⁠Con27, em ${S.evento.datas}, e seguem depois do evento.`);
     const desenha = () => {
       const W = el.clientWidth, v = W < 720, H = v ? 660 : 360;
       // t: tempo de 0 (jul/26) a 1 (jun/27, convergência); k: faixa -2..2. As faixas se fundem até t=1 e voltam a se abrir (tracejado) até t=X.
@@ -228,7 +228,7 @@
         ${F.map((_, j) => `<path class="via" d="${linha(j - 2)}"/><path class="via" stroke-dasharray="3 6" opacity=".7" d="${linha(j - 2, 1, X)}"/><path class="pulso" pathLength="1000" style="animation-delay:${-j * 1.3}s" d="${linha(j - 2)}"/>`).join("")}
         ${v ? "" : F.map((t, j) => { const [, y] = P(0, j - 2); return `<text class="faixa" x="${A.t0 - 16}" y="${y + 4}" text-anchor="end">${t}</text>`; }).join("")}
         <circle class="halo" cx="${nx}" cy="${ny}" r="62"/><circle cx="${nx}" cy="${ny}" r="44" fill="url(#${go})"/>
-        <text class="no-t" x="${nx}" y="${ny + 5}" text-anchor="middle">SCB-Con27</text>
+        <text class="no-t" x="${nx}" y="${ny + 5}" text-anchor="middle">SCB-⁠Con27</text>
         <text class="no-d" ${v ? `x="${nx}" y="${ny + 72}"` : `x="${nx}" y="${ny + 70}"`} text-anchor="middle">22–23 JUN 2027</text></svg>
         ${(/^nexus\./.test(location.hostname) || /\/nexus/.test(location.pathname)) ? `<p class="ciclo-nota">Representação da articulação contínua do SCBA e de sua convergência anual no SCB Congress.</p>` : ""}${v ? `<ul class="ciclo-leg" role="list">${F.map((t) => `<li>${t}</li>`).join("")}</ul>` : ""}<p class="ciclo-nota">Esquema ilustrativo: o calendário do SCBA é definido ao longo do ano.</p>`;
     };

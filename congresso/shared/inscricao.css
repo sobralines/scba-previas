@@ -1,4 +1,4 @@
-/* Fluxo de inscrição do SCB-Con27 (shared/inscricao.js): LP central (dentro da página) e páginas de setor (pop-up <dialog class="insc-dlg">).
+/* Fluxo de inscrição do SCB-⁠Con27 (shared/inscricao.js): LP central (dentro da página) e páginas de setor (pop-up <dialog class="insc-dlg">).
    Precisa de --f-txt, --f-num, --navy e --ease (scba.css ou setores.css). Estilo só da LP central: shared/lp-central.css */
 :root{--mar:#12113A;--pp:#F3F1EC;--og:linear-gradient(120deg,#FFE3A3 0%,#F8BB4E 45%,#EC8807 100%);--sob:clamp(2.5rem,7vw,6rem)}
 /* bloco da inscrição: fundo claro, cartão sobreposto ao topo (--sob) */
