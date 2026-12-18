@@ -13,7 +13,7 @@ var REGRAS = {
   // quem entra sem pagar é decisão 1 (presidente): nulo até decidir
   entrada: { publico: null, empresa: "pago", palestrante: null, seguranca: null, ic2: "pago" },
   comprovacao: {
-    publico: "E-mail .gov.br, validado na hora. Sem ele, documento aprovado pela equipe",
+    publico: "E-mail .gov.br, com o nome conferido pela equipe. Sem ele, foto da credencial ou de documento",
     empresa: "não se aplica",
     palestrante: "Link de convite, que mostra quem convidou",
     seguranca: null,
@@ -191,7 +191,7 @@ var SETORES = {
     $$("[data-foruns]").forEach(function (el) { el.textContent = f.length ? f.join(", ") : "nenhum marcado"; });
     var semComprova = !!p && REGRAS.comprovacao[p] === "não se aplica";
     $("[data-comprova]").hidden = semComprova; $("[data-sem-comprova]").hidden = !semComprova;
-    $("#d-email").textContent = p === "publico" ? "Se tiver, use o e-mail .gov.br: a validação é na hora." : "";
+    $("#d-email").textContent = p === "publico" ? "Se tiver, use o e-mail .gov.br: a equipe confere o nome antes de liberar." : "";
   }
 
   function vai(n, foco) {
