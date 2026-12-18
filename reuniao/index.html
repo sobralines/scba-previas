@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SCBA · Marketing · 17 de dezembro</title>
+<meta name="claude:search" content="Apresentação em slides navegada pelas setas do teclado, na identidade azul-noite e laranja do Smart City Business America. Mostra a programação de fim de ano nas redes, a prévia da página Diretoria, a situação das aprovações da diretoria, a proposta de vídeos e grupos por fórum, as decisões das inscrições e a agenda. Deck de status de marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#0B1030;--noite-2:#FFFFFF;--navy:#2F2D5E;--sol:#EC8807;--ouro:#F5A524;--sol-claro:#C96F00;--led:#3F6734;--txt:#14162B;--txt-2:#474B6B;--linha:rgba(20,22,43,.12);--card:#FFFFFF;--fundo:#F5F6FA;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--fundo);color:var(--txt);font-family:"Manrope",system-ui,sans-serif;overflow:hidden}
+.deck{position:fixed;inset:0}
+.slide{position:absolute;inset:0;padding:6vh 7vw 9vh;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transition:opacity .6s var(--ease),visibility .6s;background:radial-gradient(1100px 650px at 90% 0%,rgba(47,45,94,.10),transparent 60%),radial-gradient(900px 600px at 0% 100%,rgba(236,136,7,.10),transparent 60%),var(--fundo)}
+.slide.on{opacity:1;visibility:visible}
+.slide .a{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.slide.on .a{opacity:1;transform:none}
+.slide.on .a:nth-child(2){transition-delay:.08s}.slide.on .a:nth-child(3){transition-delay:.16s}.slide.on .a:nth-child(4){transition-delay:.24s}.slide.on .a:nth-child(5){transition-delay:.32s}.slide.on .a:nth-child(6){transition-delay:.4s}
+.kicker{font-size:clamp(12px,1.05vw,15px);letter-spacing:.22em;text-transform:uppercase;color:var(--sol);font-weight:700;margin-bottom:2.2vh;display:flex;align-items:center;gap:12px}
+.kicker:before{content:"";width:34px;height:2px;background:var(--sol)}
+h1{font-size:clamp(34px,4.6vw,76px);line-height:1.04;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.3vw,54px);line-height:1.08;font-weight:800;letter-spacing:-.015em;margin-bottom:3.5vh;max-width:22ch}
+h1 em,h2 em{font-style:normal;color:var(--sol)}
+p.lead{font-size:clamp(16px,1.45vw,22px);color:var(--txt-2);max-width:60ch;line-height:1.5}
+.logo{position:fixed;top:3.4vh;left:7vw;height:clamp(26px,3vw,40px);z-index:5;opacity:.95}
+.pg{position:fixed;top:3.8vh;right:7vw;font-size:13px;color:var(--txt-2);letter-spacing:.12em;z-index:5}
+.bar{position:fixed;left:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--sol),var(--sol-claro));transition:width .6s var(--ease);z-index:5}
+.dots{position:fixed;bottom:3.2vh;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:5}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--linha);cursor:pointer;transition:all .4s var(--ease)}
+.dots i.on{background:var(--sol);width:26px;border-radius:8px}
+/* capa */
+.capa{background:linear-gradient(100deg,rgba(245,246,250,.98) 38%,rgba(245,246,250,.55)),url(img/expo-center-norte-hora-azul.webp) center/cover}
+.capa .meta{margin-top:5vh;display:flex;gap:3vw;flex-wrap:wrap}
+.capa .meta div{border-left:2px solid var(--sol);padding-left:14px}
+.capa .meta b{display:block;font-size:clamp(15px,1.3vw,20px)}
+.capa .meta span{color:var(--txt-2);font-size:clamp(12px,1vw,15px)}
+.slogan{margin-top:4vh;font-weight:800;letter-spacing:.3em;font-size:clamp(12px,1vw,15px);color:var(--sol-claro)}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4vw;margin-top:1vh}
+.tl .c{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:2.2vh 1.3vw;position:relative;overflow:hidden}
+.tl .c:after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--sol);transition:width 1.2s var(--ease) .5s}
+.slide.on .tl .c:after{width:100%}
+.tl .d{font-size:clamp(22px,2.3vw,38px);font-weight:800;color:var(--sol-claro)}
+.tl .t{font-size:clamp(13px,1.1vw,17px);color:var(--txt);margin-top:.6vh;line-height:1.35}
+.tl .c.hoje{background:linear-gradient(160deg,rgba(236,136,7,.18),#fff);border-color:rgba(236,136,7,.6)}
+.ok-list{display:flex;gap:2vw;margin-top:4vh;flex-wrap:wrap}
+.chip{display:flex;align-items:center;gap:10px;background:rgba(63,103,52,.08);border:1px solid rgba(63,103,52,.35);color:#2E5226;padding:10px 16px;border-radius:999px;font-size:clamp(13px,1.1vw,17px);font-weight:600}
+.chip:before{content:"✓";color:var(--led);font-weight:800}
+/* dois lados */
+.duo{display:grid;grid-template-columns:1.05fr 1fr;gap:4vw;align-items:center}
+.frame{height:66vh;border-radius:18px;overflow:hidden;border:1px solid var(--linha);box-shadow:0 30px 70px -20px rgba(0,0,0,.6);background:#fff;position:relative}
+.frame img{width:100%;display:block}
+.slide.on .frame img{animation:rola 22s ease-in-out 1s infinite alternate}
+@keyframes rola{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(calc(-100% + 66vh))}}
+.frame .tag{position:absolute;top:14px;left:14px;background:var(--noite);color:#FFB547;font-size:12px;font-weight:700;letter-spacing:.12em;padding:7px 12px;border-radius:999px}
+ul.pts{list-style:none;display:flex;flex-direction:column;gap:2.1vh}
+ul.pts li{font-size:clamp(15px,1.35vw,21px);line-height:1.45;padding-left:28px;position:relative;color:var(--txt)}
+ul.pts li:before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;border-radius:3px;background:var(--sol);transform:rotate(45deg)}
+ul.pts li small{display:block;color:var(--txt-2);font-size:.82em;margin-top:3px}
+.ask{margin-top:3.5vh;border:1px dashed rgba(245,165,36,.6);border-radius:14px;padding:2vh 1.6vw;background:rgba(236,136,7,.08)}
+.ask b{color:var(--sol-claro);display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1vh}
+.ask p{font-size:clamp(14px,1.2vw,19px);line-height:1.45}
+/* pessoas */
+.grupo{margin-bottom:3vh}
+.grupo h3{font-size:clamp(13px,1vw,15px);letter-spacing:.16em;text-transform:uppercase;color:var(--txt-2);margin-bottom:1.6vh;font-weight:700}
+.ppl{display:flex;flex-wrap:wrap;gap:1.2vw}
+.p{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--linha);border-radius:999px;padding:6px 16px 6px 6px;transition:transform .5s var(--ease)}
+.p img,.p .ini{width:clamp(38px,3.3vw,52px);height:clamp(38px,3.3vw,52px);border-radius:50%;object-fit:cover;object-position:top;background:#E9ECFA;display:grid;place-items:center;font-weight:800;color:var(--navy)}
+.p b{font-size:clamp(13px,1.05vw,16px);display:block}
+.p span{font-size:clamp(11px,.85vw,13px);color:var(--txt-2)}
+.p.ok{border-color:rgba(63,103,52,.45)}
+.p.esp{border-color:rgba(245,165,36,.45)}
+.leg{display:flex;gap:18px;margin-top:1vh;font-size:13px;color:var(--txt-2)}
+/* cards de numero */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6vw;margin-bottom:4vh}
+.n{background:var(--card);border:1px solid var(--linha);border-radius:18px;padding:3vh 1.6vw}
+.n .big{font-size:clamp(40px,4.6vw,78px);font-weight:800;color:var(--sol-claro);line-height:1}
+.n .lb{margin-top:1.2vh;font-size:clamp(13px,1.1vw,17px);color:var(--txt-2);line-height:1.4}
+/* forums */
+.fr{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4vw}
+.f{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:2.4vh 1.4vw;position:relative;overflow:hidden}
+.f:before{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(236,136,7,.35),transparent 70%)}
+.f b{display:block;font-size:clamp(15px,1.35vw,21px)}
+.f span{color:var(--txt-2);font-size:clamp(12px,1vw,15px)}
+.fluxo{display:flex;align-items:center;gap:1vw;margin-top:4vh;flex-wrap:wrap}
+.fluxo div{background:var(--card);border:1px solid var(--linha);padding:12px 18px;border-radius:12px;font-weight:600;font-size:clamp(13px,1.1vw,17px)}
+.fluxo i{color:var(--sol);font-style:normal;font-weight:800}
+/* decisoes */
+.dec{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4vh 2vw}
+.dec div{display:flex;gap:14px;align-items:flex-start;padding:1.8vh 0;border-bottom:1px solid var(--linha);font-size:clamp(15px,1.3vw,20px)}
+.dec div em{font-style:normal;color:var(--sol);font-weight:800;min-width:2ch}
+/* agenda */
+.ag{display:flex;flex-direction:column;gap:1.6vh;max-width:900px}
+.ag div{display:grid;grid-template-columns:190px 1fr;gap:2vw;align-items:baseline;padding-bottom:1.6vh;border-bottom:1px solid var(--linha)}
+.ag b{color:var(--sol-claro);font-size:clamp(15px,1.3vw,20px)}
+.ag span{font-size:clamp(15px,1.3vw,20px)}
+.ag span small{display:block;color:var(--txt-2);font-size:.8em;margin-top:3px}
+.fim{align-items:center;text-align:center}
+.fim h1{font-size:clamp(44px,7vw,120px);letter-spacing:.04em}
+.ajuda{position:fixed;bottom:3vh;right:7vw;font-size:12px;color:rgba(71,75,107,.55);z-index:5}
+@media (max-width:900px){.tl{grid-template-columns:repeat(2,1fr)}.duo{grid-template-columns:1fr}.frame{height:40vh}.nums,.fr,.dec{grid-template-columns:1fr}.slide{overflow:auto;justify-content:flex-start;padding-top:12vh}}
+.tl .c,.n,.f,.p,.fluxo div{box-shadow:0 10px 30px -16px rgba(11,16,48,.25)}
+.slide.fim{background:linear-gradient(160deg,#fff,var(--fundo))}
+.dgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6vw}
+.dg h3{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--txt-2);margin-bottom:1.2vh}
+.dq{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;padding:1.15vh 12px;margin-bottom:.8vh;background:var(--card);border:1px solid var(--linha);border-radius:10px;cursor:pointer;font-size:clamp(13px,1.05vw,16px);transition:border-color .25s,transform .25s}
+.dq:hover,.dq:focus-visible{border-color:var(--sol);transform:translateX(3px)}
+.dq em{font-style:normal;color:var(--sol);font-weight:800;min-width:2ch}.dq span{flex:1}.dq i{font-style:normal;color:var(--sol);font-weight:800}
+.tcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4vw}
+.tc{display:flex;flex-direction:column;gap:6px;padding:2.4vh 1.4vw;background:var(--card);border:1px solid var(--linha);border-radius:16px;text-decoration:none;color:var(--txt);transition:border-color .25s,transform .25s;box-shadow:0 10px 30px -16px rgba(11,16,48,.25)}
+.tc:hover{border-color:var(--sol);transform:translateY(-3px)}.tc b{font-size:clamp(16px,1.35vw,21px)}.tc span{color:var(--txt-2);font-size:clamp(13px,1vw,15px)}.tc i{font-style:normal;color:var(--sol);font-weight:700;font-size:13px;margin-top:auto}
+.md{position:fixed;inset:0;background:rgba(11,16,48,.45);display:none;align-items:center;justify-content:center;z-index:20}
+.md.on{display:flex}.md div{background:#fff;max-width:620px;width:88vw;border-radius:18px;padding:4vh 2.6vw;box-shadow:0 30px 80px -20px rgba(0,0,0,.45);border-top:4px solid var(--sol);animation:sobe .35s var(--ease)}
+.md h4{font-size:clamp(20px,1.8vw,28px);margin-bottom:1.6vh}.md p{font-size:clamp(15px,1.3vw,20px);line-height:1.55;color:var(--txt-2)}
+.md button{all:unset;cursor:pointer;margin-top:2.4vh;color:var(--sol);font-weight:700}
+@keyframes sobe{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.dgs,.tcs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<img class="logo" src="img/logo-scba.webp" alt="Smart City Business America">
+<div class="pg" id="pg"></div>
+<div class="deck" id="deck">
+
+<section class="slide capa on">
+  <div class="kicker a">Marketing do Instituto</div>
+  <h1 class="a">Onde estamos<br>e o que vem <em>a seguir</em></h1>
+  <p class="lead a" style="margin-top:3vh">Reunião com o Presidente Leopoldo de Albuquerque · quinta-feira, 17 de dezembro de 2026 · atualizada com o que foi definido na reunião</p>
+  <div class="meta a">
+    <div><b>Fim de ano no ar</b><span>programação até 31/12</span></div>
+    <div><b>Diretoria no mesmo nível</b><span>pedido de 17/12, no ar</span></div>
+    <div><b>Próximos passos</b><span>vídeos, fóruns e inscrições</span></div>
+  </div>
+  <div class="slogan a">FAZER ACONTECER</div>
+</section>
+
+<section class="slide">
+  <div class="kicker a">Redes do Instituto</div>
+  <h2 class="a">O fim de ano já está <em>programado</em></h2>
+  <div class="tl a">
+    <div class="c hoje"><div class="d">17/12</div><div class="t">Vídeo Retrospectiva 2026</div></div>
+    <div class="c"><div class="d">18 · 21 · 22</div><div class="t">Cards da retrospectiva</div></div>
+    <div class="c"><div class="d">23/12</div><div class="t">Feliz Natal</div></div>
+    <div class="c"><div class="d">28 · 29 · 30</div><div class="t">Cards da retrospectiva</div></div>
+    <div class="c"><div class="d">31/12</div><div class="t">Feliz 2027, a versão nova aprovada</div></div>
+  </div>
+  <p class="lead a" style="margin-top:3vh">Tudo o que o senhor aprovou sai no Instagram, no Facebook e no LinkedIn. Cards e legendas seguem as orientações de 15/12: 2027 como evolução da proposta de valor, "participantes" no lugar de "visitantes" e o SCB-⁠Con27 como ambiente de conhecimento e decisões.</p>
+  <div class="ok-list a">
+    <div class="chip">Post do Marcos Perez publicado em 17/12</div>
+    <div class="chip">Foto nova do Paulo Bernardo no site desde 17/12</div>
+    <div class="chip">Diretoria com os CEOs no mesmo nível, no ar desde 17/12</div>
+    <div class="chip">2 notícias novas no blog: Central de Libras de Minas e PPPs de iluminação</div>
+    <div class="chip">VivaLink na matéria e na bio do Paulo Bernardo</div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="duo">
+    <div>
+      <div class="kicker a">Pedido do senhor em 17/12</div>
+      <h2 class="a">Os CEOs no <em>mesmo nível</em></h2>
+      <ul class="pts a">
+        <li>Lorenzo Madrid, Paulo Bernardo e Paulo Pan ganharam o mesmo bloco do Hermano: foto grande, biografia, destaques e LinkedIn.<small>Página Diretoria, mantendo as traduções que já existiam.</small></li>
+        <li>Já está no ar, no padrão que o senhor pediu, usando só biografias e credenciais que já estavam no site.<small>scbamerica.com/diretoria</small></li>
+      </ul>
+      <div class="ask a"><b>Para o senhor decidir</b><p>A página inicial e a página "Quem somos" seguem o mesmo padrão? Hoje elas ainda destacam só o Hermano, e dois textos da Diretoria colocam o CEO LATAM à frente. Propomos uma redação sem hierarquia para o senhor aprovar.</p></div>
+    </div>
+    <div class="frame a"><span class="tag">NO AR · DIRETORIA</span><img src="img/diretoria-desktop.jpg" alt="Prévia da página Diretoria com os CEOs no mesmo padrão"></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="kicker a">Novas páginas · prévias</div>
+  <h2 class="a">O que preparamos para o <em>SCB-⁠Con27</em></h2>
+  <div class="tcs a"><a class="tc" href="https://sobralines.github.io/scba-previas/inst/telas/" target="_blank" rel="noopener"><b>Telas para decidir</b><span>9 telas e as decisões, numa página só</span><i>Abrir ↗</i></a><a class="tc" href="https://sobralines.github.io/scba-previas/inst/plataformas/" target="_blank" rel="noopener"><b>Institucional</b><span>SCB Congress, SCBA Nexus Media, SCBA Nexus Intelligence e SCB Regional como um ciclo</span><i>Abrir ↗</i></a><a class="tc" href="https://sobralines.github.io/scba-previas/congresso/" target="_blank" rel="noopener"><b>Site do congresso</b><span>A home vira página de inscrição</span><i>Abrir ↗</i></a><a class="tc" href="https://sobralines.github.io/scba-previas/congresso/setores/" target="_blank" rel="noopener"><b>Páginas por setor</b><span>Uma página para cada público do congresso</span><i>Abrir ↗</i></a><a class="tc" href="https://sobralines.github.io/scba-previas/inst/decisoes/" target="_blank" rel="noopener"><b>Lista de decisões</b><span>Onde o senhor responde</span><i>Abrir ↗</i></a><a class="tc" href="https://scba-mapa.vercel.app" target="_blank" rel="noopener"><b>Mapa do site</b><span>108 páginas e critérios editoriais</span><i>Abrir ↗</i></a></div>
+  <p class="lead a" style="margin-top:3vh">Nada disso está no ar. São prévias para o senhor revisar; o conteúdo dos encontros regionais veio de áudio e pede a sua revisão. Os nomes já seguem o padrão da reunião: SCB Congress, SCB-⁠Con27, SCB Regional e SCB-⁠Reg27.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker a">Diretoria na Central</div>
+  <h2 class="a">Quem já aprovou o seu post</h2>
+  <div class="grupo a"><h3>Post aprovado ou publicado</h3><div class="ppl">
+    <div class="p ok"><img src="img/hermano-pinto.webp" alt=""><div><b>Hermano Pinto</b><span>CEO LATAM</span></div></div>
+    <div class="p ok"><img src="img/lorenzo-madrid.webp" alt=""><div><b>Lorenzo Madrid</b><span>CEO USA</span></div></div>
+    <div class="p ok"><img src="img/paulo-bernardo.webp" alt=""><div><b>Paulo Bernardo</b><span>CEO Portugal</span></div></div>
+    <div class="p ok"><img src="img/alexandre-burgel.webp" alt=""><div><b>Alexandre Bürgel</b><span>Mobilidade</span></div></div>
+    <div class="p ok"><img src="img/beatriz-lanza.webp" alt=""><div><b>Beatriz Lanza</b><span>Governo Digital</span></div></div>
+    <div class="p ok"><img src="img/carlos-braga.webp" alt=""><div><b>Carlos Braga</b><span>Segurança Pública</span></div></div>
+    <div class="p ok"><img src="img/eduardo-manzano.webp" alt=""><div><b>Eduardo Manzano</b><span>Planejamento Urbano</span></div></div>
+    <div class="p ok"><img src="img/marcos-perez.webp" alt=""><div><b>Marcos Perez</b><span>Jurídico</span></div></div>
+    <div class="p ok"><img src="img/patricia-aiello.webp" alt=""><div><b>Patrícia Aiello</b><span>Capital e Inovação</span></div></div>
+  </div></div>
+  <div class="grupo a"><h3>Aguardando retorno</h3><div class="ppl">
+    <div class="p esp"><img src="img/paulo-pan.webp" alt=""><div><b>Paulo Pan</b><span>CEO África · post de Kigali em preparo</span></div></div>
+    <div class="p esp"><img src="img/dustin-pozzetti.webp" alt=""><div><b>Dustin Pozzetti</b><span>IA · em viagem</span></div></div>
+    <div class="p esp"><img src="img/katia-galvane.webp" alt=""><div><b>Kátia Galvane</b><span>Saúde</span></div></div>
+    <div class="p esp"><img src="img/paulo-spaccaquerche.webp" alt=""><div><b>Paulo Spaccaquerche</b><span>Sensorização</span></div></div>
+    <div class="p esp"><img src="img/tania-gomes.webp" alt=""><div><b>Tânia Gomes</b><span>Comunicação</span></div></div>
+  </div></div>
+</section>
+
+<section class="slide">
+  <div class="kicker a">O próximo salto de conteúdo</div>
+  <h2 class="a">Vídeos longos: a <em>próxima etapa</em> com a diretoria</h2>
+  <div class="nums a">
+    <div class="n"><div class="big">1 + 5</div><div class="lb">roteiros por pessoa já na Central: um vídeo longo para o YouTube e cinco reels</div></div>
+    <div class="n"><div class="big">2</div><div class="lb">roteiros de vídeo longo já aprovados: Hermano e Patrícia</div></div>
+    <div class="n"><div class="big">1º</div><div class="lb">apresentação, matéria e post de cada um, que é o que estamos fechando agora</div></div>
+  </div>
+  <ul class="pts a">
+    <li>Ainda não cobramos a gravação do vídeo longo de propósito: primeiro fechamos apresentação e posts de cada um, sem juntar tudo de uma vez para não sobrecarregar nem confundir os VPs.</li>
+    <li>Próximo passo: passar a cada um o roteiro com data de gravação. Pode ser a pessoa sozinha ou em formato de entrevista, e o vídeo longo vira vários cortes para as redes.</li>
+    <li>Reunião de pauta com o Hermano nas próximas semanas, para programar os temas seguintes.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="kicker a">Ideia do senhor · 16 e 17/12</div>
+  <h2 class="a">Grupos por tema: <em>o que ficou da conversa</em></h2>
+  <div class="fr a">
+    <div class="f"><b>Comunidades permanentes</b><span>Abertas a quem se interessa pelo tema, inscrito ou não no congresso</span></div>
+    <div class="f"><b>O coordenador dá o tema</b><span>Sem mediar o dia todo: a equipe e a plataforma cuidam do resto</span></div>
+    <div class="f"><b>Referência que o senhor deu</b><span>1.000 pessoas por grupo até o congresso e 200 a 300 de cada grupo presentes</span></div>
+  </div>
+  <div class="fluxo a"><div>Tema do coordenador</div><i>→</i><div>Conteúdo qualificado do Instituto</div><i>→</i><div>Acesso a nomes do setor e condição especial</div><i>→</i><div>Inscrição no SCB-⁠Con27</div></div>
+  <div class="ask a"><b>Em aberto · a equipe leva as opções</b><p>Onde a comunidade fica: WhatsApp, Instagram ou outra plataforma. O senhor falou em reunir os coordenadores na próxima semana: Sensorização (Paulo Spaccaquerche), Iluminação pública (Pedro Iacovino), Mobilidade (Alexandre Bürgel), Segurança pública (Comandante Braga), Governo digital (Beatriz Lanza) e IC² (Lorenzo Madrid).</p></div>
+</section>
+
+<section class="slide">
+  <div class="kicker a">Para fechar até 10/01</div>
+  <h2 class="a">O que depende <em>do senhor</em></h2>
+  <div class="dgs a"><div class="dg"><h3>Preço e credenciais</h3><button class="dq" data-t="Valor da inscrição" data-c="Um dia, dois dias, cursos pagos à parte e sala VIP. Sem o preço, nada é captado: a abertura das inscrições está prevista entre 15 e 31/01 para o evento de 22 e 23/06/2027, no Expo Center Norte." title="Um dia, dois dias, cursos pagos à parte e sala VIP. Sem o preço, nada é captado: a abertura das inscrições está prevista entre 15 e 31/01 para o evento de 22 e 23/06/2027, no Expo Center Norte."><em>1</em><span>Valor da inscrição</span><i>+</i></button><button class="dq" data-t="Credenciais de inscrição" data-c="Quais credenciais vão existir e o que cada uma dá direito." title="Quais credenciais vão existir e o que cada uma dá direito."><em>2</em><span>Credenciais de inscrição</span><i>+</i></button><button class="dq" data-t="Credenciais de sala VIP" data-c="Quem tem acesso, o que inclui e quanto custa." title="Quem tem acesso, o que inclui e quanto custa."><em>3</em><span>Credenciais de sala VIP</span><i>+</i></button><button class="dq" data-t="Cursos" data-c="Quais cursos vamos ter e quanto custa cada um." title="Quais cursos vamos ter e quanto custa cada um."><em>4</em><span>Cursos</span><i>+</i></button><button class="dq" data-t="Preço menor para quem se inscreve cedo" data-c="A ideia é trabalhar com lotes, cada um com a sua data. O senhor confirma?" title="A ideia é trabalhar com lotes, cada um com a sua data. O senhor confirma?"><em>5</em><span>Preço menor para quem se inscreve cedo</span><i>+</i></button><button class="dq" data-t="Parcelamento" data-c="Quantas vezes e com ou sem juros. Formas previstas: Pix, boleto e cartão, sem nota de empenho. Recebimento pela Tech Alliance." title="Quantas vezes e com ou sem juros. Formas previstas: Pix, boleto e cartão, sem nota de empenho. Recebimento pela Tech Alliance."><em>6</em><span>Parcelamento</span><i>+</i></button></div><div class="dg"><h3>Regras da inscrição</h3><button class="dq" data-t="Quem entra de graça e como comprova" data-c="Proposta: convidados, palestrantes e poder público (não necessariamente todos que o órgão levar). Comprovação: e-mail de governo com o nome conferido pela equipe; sem ele, foto da credencial ou de documento." title="Proposta: convidados, palestrantes e poder público (não necessariamente todos que o órgão levar). Comprovação: e-mail de governo com o nome conferido pela equipe; sem ele, foto da credencial ou de documento."><em>7</em><span>Quem entra de graça e como comprova</span><i>+</i></button><button class="dq" data-t="Gratuidade em segurança pública" data-c="O senhor disse que vai tratar com o Comandante Braga. Caminhos apresentados: e-mail de governo conferido pela equipe ou documento enviado; os dois podem andar juntos." title="O senhor disse que vai tratar com o Comandante Braga. Caminhos apresentados: e-mail de governo conferido pela equipe ou documento enviado; os dois podem andar juntos."><em>8</em><span>Gratuidade em segurança pública</span><i>+</i></button><button class="dq" data-t="Reembolso e repasse" data-c="Os 7 dias da lei estão garantidos. Falta definir o que vale depois disso e se a inscrição pode ser repassada a outra pessoa." title="Os 7 dias da lei estão garantidos. Falta definir o que vale depois disso e se a inscrição pode ser repassada a outra pessoa."><em>9</em><span>Reembolso e repasse</span><i>+</i></button><button class="dq" data-t="Menor de 18 anos" data-c="Pode se inscrever? No fórum de segurança pública é comum o participante levar a família." title="Pode se inscrever? No fórum de segurança pública é comum o participante levar a família."><em>10</em><span>Menor de 18 anos</span><i>+</i></button><button class="dq" data-t="Chancela do Instituto" data-c="Quem valida e com que critério. Precisa de alguém de peso no setor validando antes de virar regra escrita." title="Quem valida e com que critério. Precisa de alguém de peso no setor validando antes de virar regra escrita."><em>11</em><span>Chancela do Instituto</span><i>+</i></button></div><div class="dg"><h3>Estrutura e conteúdo</h3><button class="dq" data-t="Padrão dos nomes" data-c="Já valem SCB Congress, SCB-⁠Con27, SCB Regional e SCB-⁠Reg27. Em aberto, para resolver até o fim do mês: SCB ou SCBA no Nexus, e manter ou não o America. Endereço do site, e-mail e razão social não mudam." title="Já valem SCB Congress, SCB-⁠Con27, SCB Regional e SCB-⁠Reg27. Em aberto, para resolver até o fim do mês: SCB ou SCBA no Nexus, e manter ou não o America. Endereço do site, e-mail e razão social não mudam."><em>12</em><span>Padrão dos nomes</span><i>+</i></button><button class="dq" data-t="Conselho" data-c="Quem são os 8 a 10 nomes e o que fazemos com eles: página, divulgação, papel no congresso." title="Quem são os 8 a 10 nomes e o que fazemos com eles: página, divulgação, papel no congresso."><em>13</em><span>Conselho</span><i>+</i></button><button class="dq" data-t="Fóruns e Infraestrutura" data-c="Confirmar os responsáveis de cada fórum. O fórum de Infraestrutura entra? Quem conduz?" title="Confirmar os responsáveis de cada fórum. O fórum de Infraestrutura entra? Quem conduz?"><em>14</em><span>Fóruns e Infraestrutura</span><i>+</i></button><button class="dq" data-t="Telas e encontros regionais" data-c="As telas novas podem ir ao ar? O conteúdo dos encontros regionais veio de áudio e pede a sua revisão." title="As telas novas podem ir ao ar? O conteúdo dos encontros regionais veio de áudio e pede a sua revisão."><em>15</em><span>Telas e encontros regionais</span><i>+</i></button><button class="dq" data-t="Aprovações dos VPs" data-c="Vários VPs seguem sem responder na Central. O senhor prefere cobrá-los ou autorizar que a gente fale direto com cada um?" title="Vários VPs seguem sem responder na Central. O senhor prefere cobrá-los ou autorizar que a gente fale direto com cada um?"><em>16</em><span>Aprovações dos VPs</span><i>+</i></button><button class="dq" data-t="Vídeos longos" data-c="Os roteiros estão prontos (1 longo e 5 curtos por pessoa). Quem grava e quando." title="Os roteiros estão prontos (1 longo e 5 curtos por pessoa). Quem grava e quando."><em>17</em><span>Vídeos longos</span><i>+</i></button><button class="dq" data-t="Reunião de pauta" data-c="Daqui a cerca de 15 dias, com o Hermano como principal, Alexandre Bürgel, Lorenzo e talvez Patrícia. O senhor convoca ou nós convocamos?" title="Daqui a cerca de 15 dias, com o Hermano como principal, Alexandre Bürgel, Lorenzo e talvez Patrícia. O senhor convoca ou nós convocamos?"><em>18</em><span>Reunião de pauta</span><i>+</i></button></div></div>
+  <p class="lead a" style="margin-top:2.5vh;font-size:clamp(13px,1.05vw,16px)">Toque em um item para ver o contexto. Os itens 1 a 11, de inscrição, podem ser respondidos na <a href="https://sobralines.github.io/scba-previas/inst/decisoes/" target="_blank" rel="noopener" style="color:var(--sol-claro);font-weight:700">lista de decisões</a>; os demais, na reunião ou por mensagem.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker a">Próximos dias</div>
+  <h2 class="a">Agenda</h2>
+  <div class="ag a">
+    <div><b>17/12, 16h</b><span>Vídeo Retrospectiva 2026 nas três redes</span></div>
+    <div><b>18/12, 14h30</b><span>Conversa com o grupo SCBA TIC</span></div>
+    <div><b>18/12, 17h</b><span>Reunião com o Lorenzo<small>site do IC² e canal SCBA TV</small></span></div>
+    <div><b>18 a 31/12</b><span>Cards, Natal e Feliz 2027 programados</span></div>
+    <div><b>A partir de 21/12</b><span>Reunião com os coordenadores sobre os grupos<small>o senhor vai marcar</small></span></div>
+    <div><b>Até 31/12</b><span>Padrão de nomes: SCB, SCBA e America<small>decisão do senhor</small></span></div>
+    <div><b>Até 10/01</b><span>Decisões da lista, para abrir as inscrições entre 15 e 31/01</span></div>
+    <div><b>Proposta</b><span>Reunião fixa a cada 15 dias, 30 min, durante a viagem<small>aprovações sempre pela Central; WhatsApp só para urgência</small></span></div>
+  </div>
+</section>
+
+<section class="slide fim">
+  <img class="a" src="img/logo-scba.webp" alt="" style="height:clamp(50px,6vw,90px);margin:0 auto 5vh">
+  <h1 class="a">FAZER <em>ACONTECER</em></h1>
+  <p class="lead a" style="margin:3vh auto 0">Obrigado, Presidente.</p>
+</section>
+
+</div>
+<div class="dots" id="dots"></div>
+<div class="bar" id="bar"></div>
+<div class="md" id="md"><div><h4 id="mdt"></h4><p id="mdc"></p><button id="mdx">Fechar</button></div></div>
+<script>
+(function(){
+  var s=[].slice.call(document.querySelectorAll('.slide')),i=0,d=document.getElementById('dots');
+  s.forEach(function(_,k){var e=document.createElement('i');e.onclick=function(){go(k)};d.appendChild(e)});
+  function go(n){n=Math.max(0,Math.min(s.length-1,n));s[i].classList.remove('on');i=n;s[i].classList.add('on');
+    [].forEach.call(d.children,function(e,k){e.classList.toggle('on',k===i)});
+    document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';
+    document.getElementById('pg').textContent=String(i+1).padStart(2,'0')+' / '+String(s.length).padStart(2,'0');
+    history.replaceState(null,'','#'+(i+1));}
+  document.addEventListener('keydown',function(e){
+    if(['ArrowRight','PageDown',' ','Enter'].indexOf(e.key)>-1){e.preventDefault();go(i+1)}
+    else if(['ArrowLeft','PageUp','Backspace'].indexOf(e.key)>-1){e.preventDefault();go(i-1)}
+    else if(e.key==='Home')go(0);else if(e.key==='End')go(s.length-1);
+    else if(e.key==='f'||e.key==='F'){try{var q=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();q&&q.catch&&q.catch(function(){})}catch(_){}}});
+  var x0=null;document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(i+(dx<0?1:-1));x0=null});
+  var md=document.getElementById('md');
+  document.querySelectorAll('.dq').forEach(function(b){b.addEventListener('click',function(){document.getElementById('mdt').textContent=b.dataset.t;document.getElementById('mdc').textContent=b.dataset.c;md.classList.add('on')})});
+  md.addEventListener('click',function(e){if(e.target===md||e.target.id==='mdx')md.classList.remove('on')});
+  document.addEventListener('keydown',function(e){if(md.classList.contains('on')){if(e.key==='Escape')md.classList.remove('on');e.stopImmediatePropagation()}},true);
+  var h=parseInt(location.hash.slice(1),10);go(h>0?h-1:0);
+})();
+</script>
+</body>
+</html>
