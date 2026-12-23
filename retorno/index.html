@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SCBA · SCB-&#8288;Con27 · Janeiro de 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#2F2D5E;--sol:#EC8807;--sol-claro:#A85C00;--txt:#14162B;--txt-2:#474B6B;--linha:rgba(20,22,43,.14);--card:#fff;--fundo:#F5F6FA;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--fundo);color:var(--txt);font-family:"Manrope",system-ui,sans-serif;overflow:hidden}
+.slide{position:fixed;inset:0;padding:12vh 7vw 13vh;display:flex;flex-direction:column;justify-content:safe center;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s;background:radial-gradient(1100px 650px at 90% 0%,rgba(47,45,94,.10),transparent 60%),radial-gradient(900px 600px at 0% 100%,rgba(236,136,7,.10),transparent 60%),var(--fundo)}
+.slide>*{flex-shrink:0}
+.slide.on{opacity:1;visibility:visible}
+.capa{background:linear-gradient(100deg,rgba(245,246,250,.98) 38%,rgba(245,246,250,.6)),url(img/expo-center-norte-hora-azul.webp) center/cover}
+.kicker{font-size:clamp(12px,1.05vw,15px);letter-spacing:.2em;text-transform:uppercase;color:var(--sol-claro);font-weight:700;margin-bottom:2.2vh;display:flex;align-items:center;gap:12px}
+.kicker:before{content:"";width:34px;height:2px;background:var(--sol);flex:none}
+h1{font-size:clamp(34px,5vw,84px);line-height:1.04;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.4vw,58px);line-height:1.1;font-weight:800;letter-spacing:-.015em;margin-bottom:4vh;max-width:22ch}
+h1 em,h2 em{font-style:normal;color:var(--sol-claro)}
+p.lead{font-size:clamp(16px,1.5vw,24px);color:var(--txt-2);max-width:56ch;line-height:1.5;margin-top:3vh}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:clamp(14px,2.4vh,30px) clamp(16px,1.4vw,28px)}
+.c b{display:block;font-size:clamp(20px,2.2vw,40px);font-weight:800;color:var(--sol-claro);line-height:1.15;margin-bottom:6px}
+.c span{display:block;font-size:clamp(14px,1.2vw,21px);line-height:1.4}
+.c h3{font-size:clamp(16px,1.4vw,24px);margin-bottom:10px;color:var(--navy)}
+.c ul{list-style:none;font-size:clamp(14px,1.2vw,20px);line-height:1.4;display:grid;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--linha);border-radius:999px;padding:10px 18px;font-weight:600;font-size:clamp(14px,1.3vw,22px)}
+.n92{font-size:clamp(90px,14vw,230px);font-weight:800;color:var(--sol-claro);line-height:.95;letter-spacing:-.03em}
+.ag{display:grid;gap:clamp(6px,1.4vh,14px);max-width:62rem;list-style:none}
+.ag li{display:grid;grid-template-columns:minmax(7.5em,max-content) 1fr;gap:18px;border-bottom:1px solid var(--linha);padding-bottom:clamp(5px,1.1vh,12px);font-size:clamp(14px,1.4vw,23px)}
+.ag b{color:var(--sol-claro)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:3vh}
+.links a{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:clamp(12px,1vw,15px);border-radius:999px;padding:12px 20px}
+details{margin-top:3vh;max-width:64ch;color:var(--txt-2);font-size:clamp(13px,1.05vw,17px);line-height:1.5}
+summary{cursor:pointer;font-weight:700;width:max-content}
+details p{margin-top:8px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.logo{position:fixed;top:3.4vh;left:7vw;height:clamp(24px,3vw,40px);z-index:5}
+.pg{position:fixed;top:3.8vh;right:7vw;font-size:13px;color:var(--txt-2);letter-spacing:.12em;z-index:5}
+nav{position:fixed;bottom:2.4vh;right:7vw;display:flex;gap:10px;z-index:5}
+nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);background:var(--card);color:var(--txt);font:700 18px/1 inherit;cursor:pointer}
+.bar{position:fixed;left:0;bottom:0;height:3px;background:var(--sol);transition:width .5s var(--ease);z-index:5}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<img class="logo" src="img/logo-scba.webp" alt="Smart City Business America">
+<div class="pg" id="pg" aria-live="polite"></div>
+<main>
+
+<section class="slide capa on">
+  <div class="kicker">Janeiro de 2027</div>
+  <h1>2027 começa<br><em>em venda</em></h1>
+  <p class="lead">SCB-&#8288;Con27 · 22 e 23 de junho · Expo Center Norte</p>
+  <details><summary>Fala de apoio</summary><p>Três partes: o que ficou pronto desde 17/12, o que depende do senhor e o calendário até junho.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">Desde 17/12</div>
+  <h2>O que <em>entrou no ar</em></h2>
+  <div class="g">
+    <div class="c"><b>17/12</b><span>Diretoria com os CEOs no mesmo nível</span></div>
+    <div class="c"><b>23/12</b><span>Menu Temas, em três idiomas</span></div>
+    <div class="c"><b>23/12</b><span>Matérias do blog levam aos temas</span></div>
+    <div class="c"><b>23/12</b><span>Painel de indicadores corrigido</span></div>
+  </div>
+  <div class="links"><a href="https://scbamerica.com/temas/seguranca-publica/" target="_blank" rel="noopener">Ver temas</a><a href="https://scbamerica.com/diretoria/" target="_blank" rel="noopener">Diretoria</a></div>
+  <details><summary>Fala de apoio</summary><p>O menu Temas está no site do Instituto e no blog e leva a cinco páginas: segurança pública, mobilidade urbana, inteligência artificial, saúde e governo digital e internet das coisas. Treze matérias do blog passaram a apontar para o tema.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">SCB Congress desde 2012</div>
+  <h2>A base para <em>vender</em></h2>
+  <div class="g">
+    <div class="c"><b>+60.000</b><span>participações em 13 edições</span></div>
+    <div class="c"><b>+1.200</b><span>municípios representados</span></div>
+    <div class="c"><b>+50</b><span>países representados</span></div>
+    <div class="c"><b>+500</b><span>instituições</span></div>
+  </div>
+  <details><summary>Fala de apoio</summary><p>São os indicadores acumulados já publicados em scbamerica.com, onde constam também mais de 3.000 participações de palestrantes.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">Prévia, fora do ar</div>
+  <h2>Uma página de inscrição <em>por setor</em></h2>
+  <ul class="chips"><li>Mobilidade</li><li>Sensorização</li><li>Iluminação pública</li><li>Segurança pública</li><li>Governo digital</li><li>IC²</li></ul>
+  <div class="links"><a href="https://sobralines.github.io/scba-previas/congresso/setores/" target="_blank" rel="noopener">Abrir prévia</a></div>
+  <details><summary>Fala de apoio</summary><p>Cada público do congresso ganha uma entrada própria. O cadastro está desligado na prévia e nada foi publicado no site do congresso.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">IC² 2027</div>
+  <h2>Site novo pronto <em>em prévia</em></h2>
+  <ul class="ag">
+    <li><b>18/01</b><span>abre a submissão</span></li>
+    <li><b>18/04</b><span>encerra a submissão</span></li>
+    <li><b>22 e 23/06</b><span>conferência, Expo Center Norte</span></li>
+  </ul>
+  <div class="links"><a href="https://ic2-scbamerica.vercel.app/" target="_blank" rel="noopener">Site novo</a><a href="https://sobralines.github.io/scba-previas/retorno-ic2/" target="_blank" rel="noopener">Divulgação</a></div>
+  <details><summary>Fala de apoio</summary><p>A prévia está em português, inglês e espanhol. O endereço oficial ainda mostra o site antigo. A proposta de divulgação vai de 04/01 a 23/06. Avaliação até 23/05 e aprovados em 31/05.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">Canal SCBA TV</div>
+  <div class="n92">92</div>
+  <h2>vídeos com textos prontos para <em>aprovação</em></h2>
+  <p class="lead">Nada foi alterado no canal.</p>
+  <details><summary>Fala de apoio</summary><p>Cada vídeo tem título, descrição, capítulos quando cabem, comentário fixado e tags. Alguns pedem conferência de nome ou assunto antes de subir. Miniaturas ficam para depois, quando o estilo for escolhido.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">Janeiro a junho</div>
+  <h2>O <em>calendário</em></h2>
+  <ul class="ag">
+    <li><b>Até 10/01</b><span>decisões</span></li>
+    <li><b>15 a 31/01</b><span>abrir inscrições (meta)</span></li>
+    <li><b>18/01 a 18/04</b><span>submissão ao IC²</span></li>
+    <li><b>31/05</b><span>trabalhos aprovados</span></li>
+    <li><b>22 e 23/06</b><span>SCB-&#8288;Con27 e IC²</span></li>
+  </ul>
+  <details><summary>Fala de apoio</summary><p>A abertura das inscrições entre 15 e 31/01 depende do preço definido. As datas do IC² e do congresso já estão publicadas.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">Três decisões</div>
+  <h2>O que depende <em>do senhor</em></h2>
+  <div class="g">
+    <div class="c"><h3>Nome "America"</h3><ul><li>A. Manter</li><li>B. Retirar</li></ul></div>
+    <div class="c"><h3>Preço da inscrição</h3><ul><li>A. Definir agora</li><li>B. Marcar a data</li></ul></div>
+    <div class="c"><h3>Grupos por tema</h3><ul><li>A. No WhatsApp</li><li>B. Outra plataforma</li></ul></div>
+  </div>
+  <div class="links"><a href="https://sobralines.github.io/scba-previas/inst/decisoes/" target="_blank" rel="noopener">Lista completa</a></div>
+  <details><summary>Fala de apoio</summary><p>Nome: retirar muda a marca, não a razão social, o endereço do site nem o e-mail. Preço: sem valor, a captação de inscrições não começa; vale também definir se haverá lote com preço menor para quem se inscreve cedo. Grupos: o coordenador dá o tema e a equipe cuida do restante.</p></details>
+</section>
+
+<section class="slide">
+  <div class="kicker">A partir de agora</div>
+  <h2>Próximos <em>passos</em></h2>
+  <ul class="ag">
+    <li><b>1</b><span>Fechar as três decisões</span></li>
+    <li><b>2</b><span>Publicar o site novo do IC²</span></li>
+    <li><b>3</b><span>Abrir as inscrições</span></li>
+    <li><b>4</b><span>Divulgar o IC²</span></li>
+    <li><b>5</b><span>Aprovar os textos do canal</span></li>
+  </ul>
+  <details><summary>Fala de apoio</summary><p>O site novo do IC² precisa estar no endereço oficial antes de 18/01, porque a divulgação aponta para a chamada de trabalhos dele.</p></details>
+</section>
+
+</main>
+<nav aria-label="Telas"><button type="button" id="ant" aria-label="Tela anterior">&#8249;</button><button type="button" id="prox" aria-label="Próxima tela">&#8250;</button></nav>
+<div class="bar" id="bar"></div>
+<script>
+(function(){
+  var s=document.querySelectorAll('.slide'),i=0;
+  function go(n){n=Math.max(0,Math.min(s.length-1,n));s[i].classList.remove('on');i=n;s[i].classList.add('on');s[i].scrollTop=0;
+    document.getElementById('bar').style.width=((i+1)/s.length*100)+'%';
+    document.getElementById('pg').textContent=(i+1)+' / '+s.length;
+    history.replaceState(null,'','#'+(i+1));}
+  document.getElementById('ant').onclick=function(){go(i-1)};
+  document.getElementById('prox').onclick=function(){go(i+1)};
+  document.addEventListener('keydown',function(e){
+    if((e.key===' '||e.key==='Enter')&&e.target.closest('a,button,summary'))return;
+    if(['ArrowRight','PageDown',' ','Enter'].indexOf(e.key)>-1){e.preventDefault();go(i+1)}
+    else if(['ArrowLeft','PageUp','Backspace'].indexOf(e.key)>-1){e.preventDefault();go(i-1)}
+    else if(e.key==='Home')go(0);else if(e.key==='End')go(s.length-1);});
+  var x0=null,y0=null;
+  document.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  document.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))go(i+(dx<0?1:-1));x0=null});
+  go((parseInt(location.hash.slice(1),10)||1)-1);
+})();
+</script>
+</body>
+</html>
